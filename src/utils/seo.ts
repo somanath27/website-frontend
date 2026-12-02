@@ -5,7 +5,7 @@ export const generateLocalBusinessSchema = () => ({
   '@type': 'LocalBusiness',
   name: BUSINESS_INFO.name,
   description: 'Water purifier and kitchen chimney sales, installation & repair services',
-  url: 'https://www.saraswatienterprises.net.in',
+  url: 'https://saraswatienterprises.net.in',
   telephone: BUSINESS_INFO.phone,
   email: BUSINESS_INFO.email,
   address: {
@@ -77,7 +77,7 @@ export const generateBreadcrumbSchema = (items: Array<{ name: string; url?: stri
     '@type': 'ListItem',
     position: idx + 1,
     name: item.name,
-    ...(item.url && { item: `https://www.saraswatienterprises.net.in${item.url}` }),
+    ...(item.url && { item: `https://saraswatienterprises.net.in${item.url}` }),
   })),
 });
 
@@ -98,7 +98,7 @@ export const generateOrganizationSchema = () => ({
   '@context': 'https://schema.org',
   '@type': 'Organization',
   name: BUSINESS_INFO.name,
-  url: 'https://www.saraswatienterprises.net.in',
+  url: 'https://saraswatienterprises.net.in',
   logo: '/assets/images/logo.png',
   sameAs: [],
   contactPoint: {

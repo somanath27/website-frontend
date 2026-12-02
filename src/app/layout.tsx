@@ -29,11 +29,11 @@ export const metadata: Metadata = {
     title: 'Saraswati Enterprises | Water Purifier Sales & Services',
     description:
       'Get clean, safe drinking water with Saraswati Enterprises. We provide reliable water purifier services in Odisha.',
-    url: 'https://www.saraswatienterprises.net.in',
+    url: 'https://saraswatienterprises.net.in',
     siteName: 'Saraswati Enterprises',
     images: [
       {
-        url: 'https://www.saraswatienterprises.net.in/assets/images/products/web/kent-grand-star.jpg',
+        url: 'https://saraswatienterprises.net.in/assets/images/products/web/kent-grand-star.jpg',
         width: 1200,
         height: 630,
         alt: 'Saraswati Enterprises Water Purifier',
@@ -50,10 +50,11 @@ export const metadata: Metadata = {
       follow: true,
     },
   },
-  metadataBase: new URL('https://www.saraswatienterprises.net.in'),
+  metadataBase: new URL('https://saraswatienterprises.net.in'),
   alternates: { canonical: '/' },
   icons: {
     icon: '/favicon.ico',
+    apple: '/apple-touch-icon.png',
   },
 };
 
@@ -64,7 +65,7 @@ export default function RootLayout({
 }>) {
   const googleAdsId = process.env.NEXT_PUBLIC_GOOGLE_ADS_ID;
   const gtmId = process.env.NEXT_PUBLIC_GTM_ID || 'GTM-W245FH97';
-  
+
   return (
     <html lang="en">
       {/* Google Tag Manager Script */}
@@ -73,7 +74,7 @@ export default function RootLayout({
         strategy="afterInteractive"
         src={`https://www.googletagmanager.com/gtm.js?id=${gtmId}`}
       />
-      
+
       {/* Google Tag Manager Script Setup */}
       <Script id="google-tag-manager" strategy="afterInteractive">
         {`
@@ -106,7 +107,9 @@ export default function RootLayout({
       >
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(generateLocalBusinessSchema()) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(generateLocalBusinessSchema()),
+          }}
         />
         {children}
         <FloatingActions />

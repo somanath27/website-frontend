@@ -4,7 +4,7 @@ import getPhotoProducts from '@/utils/products';
 import { Product } from '@/types/product';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://www.saraswatienterprises.net.in';
+  const baseUrl = 'https://saraswatienterprises.net.in';
   const allProducts = getPhotoProducts(products as Product[]);
 
   const staticRoutes = [

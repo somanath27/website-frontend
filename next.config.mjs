@@ -10,10 +10,10 @@ const nextConfig = {
         has: [
           {
             type: 'host',
-            value: 'saraswatienterprises.net.in',
+            value: 'www.saraswatienterprises.net.in',
           },
         ],
-        destination: 'https://www.saraswatienterprises.net.in/:path*',
+        destination: 'https://saraswatienterprises.net.in/:path*',
         permanent: true,
       },
     ];

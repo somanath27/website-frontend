@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://www.saraswatienterprises.net.in',
+    url: 'https://saraswatienterprises.net.in',
     title: 'Saraswati Enterprises | Water Purifiers & Services in Soro',
     description:
       'Professional water purifier sales, installation & repair services in Soro & Balasore',

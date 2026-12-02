@@ -5,9 +5,6 @@ import {
   MailIcon,
   Phone,
   MapPin,
-  Facebook,
-  Instagram,
-  Twitter,
 } from 'lucide-react';
 import Image from 'next/image';
 
@@ -28,10 +25,17 @@ export default function Footer() {
             />
             <h3 className="text-xl font-bold">Saraswati Enterprises</h3>
           </div>
-          <p className="text-sm text-gray-300">
+          <p className="text-sm text-gray-300 mb-4">
             Trusted RO sales, installation and service in Soro, Balasore and
             nearby villages.
           </p>
+          {/* Mobile Call Button */}
+          <a
+            href="tel:+919439263319"
+            className="inline-block md:hidden bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded-lg transition"
+          >
+            📞 Call Now
+          </a>
         </div>
 
         {/* Contact Info */}
@@ -83,22 +87,6 @@ export default function Footer() {
               <Link href="/terms-and-conditions">Terms & Conditions</Link>
             </li>
           </ul>
-        </div>
-
-        {/* Socials */}
-        <div className="md:col-span-2">
-          <h4 className="text-lg font-semibold mb-4">Follow Us</h4>
-          <div className="flex space-x-4 text-white">
-            <Link href="https://facebook.com" target="_blank">
-              <Facebook className="hover:text-blue-500" />
-            </Link>
-            <Link href="https://instagram.com" target="_blank">
-              <Instagram className="hover:text-pink-500" />
-            </Link>
-            <Link href="https://twitter.com" target="_blank">
-              <Twitter className="hover:text-sky-400" />
-            </Link>
-          </div>
         </div>
 
         {/* Map */}
