@@ -63,8 +63,27 @@ export default function RootLayout({
   children: ReactNode;
 }>) {
   const googleAdsId = process.env.NEXT_PUBLIC_GOOGLE_ADS_ID;
+  const gtmId = process.env.NEXT_PUBLIC_GTM_ID || 'GTM-W245FH97';
+  
   return (
     <html lang="en">
+      {/* Google Tag Manager Script */}
+      <Script
+        async
+        strategy="afterInteractive"
+        src={`https://www.googletagmanager.com/gtm.js?id=${gtmId}`}
+      />
+      
+      {/* Google Tag Manager Script Setup */}
+      <Script id="google-tag-manager" strategy="afterInteractive">
+        {`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+        `}
+      </Script>
+
+      {/* Google Analytics Script */}
       <Script
         strategy="afterInteractive"
         src={`https://www.googletagmanager.com/gtag/js?id=${googleAdsId}`}

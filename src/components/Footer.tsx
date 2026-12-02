@@ -72,6 +72,19 @@ export default function Footer() {
           </ul>
         </div>
 
+        {/* Legal Links */}
+        <div className="md:col-span-2">
+          <h4 className="text-lg font-semibold mb-4">Legal</h4>
+          <ul className="space-y-2 text-sm text-gray-300">
+            <li>
+              <Link href="/privacy-policy">Privacy Policy</Link>
+            </li>
+            <li>
+              <Link href="/terms-and-conditions">Terms & Conditions</Link>
+            </li>
+          </ul>
+        </div>
+
         {/* Socials */}
         <div className="md:col-span-2">
           <h4 className="text-lg font-semibold mb-4">Follow Us</h4>
