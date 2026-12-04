@@ -1,9 +1,7 @@
-import type { Metadata } from 'next';
-
-export const metadata: Metadata = {
-  title: 'Saraswati Enterprises',
-  description: 'Quality water purifiers and kitchen chimneys',
-};
+import { NextIntlClientProvider } from 'next-intl';
+import { getMessages } from 'next-intl/server';
+import { notFound } from 'next/navigation';
+import { locales } from '@/i18n/request';
 
 interface LayoutProps {
   children: React.ReactNode;
@@ -14,22 +12,16 @@ interface LayoutProps {
 
 export default async function LocaleLayout({ children, params }: LayoutProps) {
   const { locale } = await params;
-  
+
+  if (!locales.includes(locale as any)) {
+    notFound();
+  }
+
+  const messages = await getMessages({ locale });
+
   return (
-    <html lang={locale} suppressHydrationWarning>
-      <head>
-        {/* GTM */}
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-M83RBHLTDJ"></script>
-        <script dangerouslySetInnerHTML={{
-          __html: `
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-M83RBHLTDJ');
-          `
-        }} />
-      </head>
-      <body>{children}</body>
-    </html>
+    <NextIntlClientProvider locale={locale} messages={messages}>
+      {children}
+    </NextIntlClientProvider>
   );
 }
