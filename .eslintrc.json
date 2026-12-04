@@ -9,7 +9,12 @@
     "plugin:react/jsx-runtime"
   ],
   "rules": {
-    "react/jsx-filename-extension": [1, { "extensions": [".tsx"] }],
+    "react/jsx-filename-extension": [
+      1,
+      {
+        "extensions": [".tsx"]
+      }
+    ],
     "react/jsx-one-expression-per-line": "off",
     "import/extensions": [
       "error",
@@ -21,7 +26,6 @@
         "tsx": "never"
       }
     ],
-
     "import/no-extraneous-dependencies": [
       "error",
       {
@@ -31,6 +35,23 @@
       }
     ],
     "comma-dangle": "off",
-    "object-curly-newline": "off"
-  }
+    "object-curly-newline": "off",
+    "operator-linebreak": "off",
+    "implicit-arrow-linebreak": "off",
+    "react/jsx-curly-newline": "off",
+    "import/prefer-default-export": "off"
+  },
+  "overrides": [
+    {
+      "files": ["**/__tests__/**/*.ts"],
+      "rules": {
+        "import/no-extraneous-dependencies": [
+          "error",
+          {
+            "devDependencies": true
+          }
+        ]
+      }
+    }
+  ]
 }

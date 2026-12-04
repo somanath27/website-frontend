@@ -1,6 +1,6 @@
 // Google Analytics & Ads Conversion Tracking Events
 
-export type TrackingEventType = 
+export type TrackingEventType =
   | 'click_call'
   | 'click_whatsapp'
   | 'submit_service_booking'
@@ -22,8 +22,18 @@ interface TrackingEventPayload {
   [key: string]: unknown;
 }
 
+const FORM_EVENT_NAMES: Record<
+  'booking' | 'enquiry' | 'contact',
+  TrackingEventType
+> = {
+  booking: 'submit_service_booking',
+  enquiry: 'submit_product_enquiry',
+  contact: 'submit_contact_form',
+};
+
 declare global {
   interface Window {
+    // eslint-disable-next-line no-unused-vars -- type-only parameter names
     gtag?: (...args: unknown[]) => void;
   }
 }
@@ -33,15 +43,19 @@ declare global {
  * Can be called with just event type, or with event and data object
  * Uses gtag if available, otherwise logs to console
  */
-export const trackEvent = (eventOrPayload: TrackingEventType | TrackingEventPayload, data?: Record<string, unknown>) => {
+export const trackEvent = (
+  eventOrPayload: TrackingEventType | TrackingEventPayload,
+  data?: Record<string, unknown>
+) => {
   if (typeof window === 'undefined') return;
 
   // Handle both calling styles:
   // trackEvent({ event: 'click_call', phone: '...' })
   // trackEvent('click_call', { phone: '...' })
-  const payload: TrackingEventPayload = typeof eventOrPayload === 'string'
-    ? { event: eventOrPayload, ...data }
-    : eventOrPayload;
+  const payload: TrackingEventPayload =
+    typeof eventOrPayload === 'string'
+      ? { event: eventOrPayload, ...data }
+      : eventOrPayload;
 
   // Send to GA4 via gtag
   if (typeof window.gtag !== 'undefined') {
@@ -82,7 +96,11 @@ export const trackWhatsAppClick = (message?: string) => {
 /**
  * Track product view
  */
-export const trackProductView = (productId: string, productName: string, category: string) => {
+export const trackProductView = (
+  productId: string,
+  productName: string,
+  category: string
+) => {
   trackEvent({
     event: 'view_product',
     product: productName,
@@ -105,11 +123,12 @@ export const trackCategoryView = (category: string) => {
 /**
  * Track form submission
  */
-export const trackFormSubmission = (formType: 'booking' | 'enquiry' | 'contact', data?: Record<string, unknown>) => {
+export const trackFormSubmission = (
+  formType: 'booking' | 'enquiry' | 'contact',
+  data?: Record<string, unknown>
+) => {
   trackEvent({
-    event: formType === 'booking' ? 'submit_service_booking' : 
-           formType === 'enquiry' ? 'submit_product_enquiry' : 
-           'submit_contact_form',
+    event: FORM_EVENT_NAMES[formType],
     ...data,
     value: 1,
   });
@@ -128,7 +147,10 @@ export const trackLandingPageView = (pageName: string) => {
 /**
  * Track enquiry button clicks
  */
-export const trackEnquiryClick = (enquiryType: string, productOrService?: string) => {
+export const trackEnquiryClick = (
+  enquiryType: string,
+  productOrService?: string
+) => {
   trackEvent({
     event: 'click_enquiry_button',
     enquiry_type: enquiryType,

@@ -1,7 +1,8 @@
 'use client';
 
 import Image from 'next/image';
-import Link from 'next/link';
+import { useTranslations } from 'next-intl';
+import { Link } from '@/i18n/navigation';
 import { Product } from '@/types/product';
 import { BUSINESS_INFO } from '@/data/constants';
 import { MessageCircle, Phone, ArrowRight, Gauge, Wind } from 'lucide-react';
@@ -11,7 +12,11 @@ interface ProductCardProps {
 }
 
 export default function ProductCard({ product }: ProductCardProps) {
-  const whatsappMessage = `Hello Saraswati Enterprises, I'm interested in the ${product.brand} ${product.model}. Please share the price, availability and installation details.`;
+  const t = useTranslations('productCard');
+  const whatsappMessage = t('whatsappMessage', {
+    brand: product.brand,
+    model: product.model,
+  });
   const whatsappLink = `https://wa.me/${BUSINESS_INFO.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(whatsappMessage)}`;
   const detailHref = `/products/${product.category}/${product.slug}`;
   function isPlaceholder(value?: string): boolean {
@@ -37,7 +42,9 @@ export default function ProductCard({ product }: ProductCardProps) {
           />
         ) : (
           <div className="flex h-full items-center justify-center bg-gradient-to-br from-blue-50 to-blue-100">
-            <span className="text-sm text-gray-500">Photo coming soon</span>
+            <span className="text-sm text-gray-500">
+              {t('photoComingSoon')}
+            </span>
           </div>
         )}
         <span className="absolute left-3 top-3 rounded-full bg-blue-600 px-3 py-1 text-xs font-bold uppercase tracking-wide text-white shadow">
@@ -79,7 +86,7 @@ export default function ProductCard({ product }: ProductCardProps) {
         </div>
 
         <p className="mt-2 sm:mt-3 text-xs font-semibold text-gray-800 sm:text-sm">
-          Contact us for price &amp; availability
+          {t('contactPrice')}
         </p>
 
         {/* CTAs */}
@@ -92,21 +99,21 @@ export default function ProductCard({ product }: ProductCardProps) {
               className="flex items-center justify-center gap-1.5 rounded-lg bg-green-500 py-2 text-xs font-semibold text-white transition hover:bg-green-600 sm:text-sm"
             >
               <MessageCircle size={16} />
-              WhatsApp
+              {t('whatsapp')}
             </a>
             <a
               href={`tel:${BUSINESS_INFO.phone}`}
               className="flex items-center justify-center gap-1.5 rounded-lg bg-blue-600 py-2 text-xs font-semibold text-white transition hover:bg-blue-700 sm:text-sm"
             >
               <Phone size={16} />
-              Call
+              {t('call')}
             </a>
           </div>
           <Link
             href={detailHref}
             className="flex w-full items-center justify-center gap-1.5 rounded-lg border-2 border-blue-600 py-1.5 text-xs font-semibold text-blue-600 transition hover:bg-blue-50 sm:text-sm"
           >
-            View Details <ArrowRight size={14} />
+            {t('viewDetails')} <ArrowRight size={14} />
           </Link>
         </div>
       </div>

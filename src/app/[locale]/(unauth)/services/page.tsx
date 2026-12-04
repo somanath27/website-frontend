@@ -1,0 +1,86 @@
+'use client';
+
+import { Link } from '@/i18n/navigation';
+import { motion } from 'framer-motion';
+import { useTranslations } from 'next-intl';
+import { Wrench, ShieldCheck, RefreshCw, Zap } from 'lucide-react';
+
+export default function ServicesPage() {
+  const t = useTranslations('services.page');
+
+  const services = [
+    {
+      title: t('items.installation.title'),
+      description: t('items.installation.description'),
+      icon: Wrench,
+    },
+    {
+      title: t('items.maintenance.title'),
+      description: t('items.maintenance.description'),
+      icon: RefreshCw,
+    },
+    {
+      title: t('items.filter.title'),
+      description: t('items.filter.description'),
+      icon: ShieldCheck,
+    },
+    {
+      title: t('items.repair.title'),
+      description: t('items.repair.description'),
+      icon: Zap,
+    },
+  ];
+
+  return (
+    <main className="mx-auto mt-40 max-w-7xl px-4 text-[#101010]">
+      <section className="text-center mb-20">
+        <motion.h1
+          className="text-4xl font-extrabold md:text-5xl mb-4"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+        >
+          {t('heroTitle')}
+        </motion.h1>
+        <motion.p
+          className="max-w-2xl mx-auto text-lg text-gray-600"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.2 }}
+        >
+          {t('heroDescription')}
+        </motion.p>
+      </section>
+
+      <section className="grid grid-cols-1 md:grid-cols-2 gap-10 mb-24">
+        {services.map(({ title, description, icon: Icon }) => (
+          <motion.div
+            key={title}
+            className="flex items-start gap-6 rounded-xl bg-white p-6 shadow hover:shadow-md transition"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5 }}
+            viewport={{ once: true }}
+          >
+            <Icon className="mt-1 h-8 w-8 text-blue-600" />
+            <div>
+              <h3 className="text-xl font-semibold mb-1">{title}</h3>
+              <p className="text-gray-600 text-sm">{description}</p>
+            </div>
+          </motion.div>
+        ))}
+      </section>
+
+      <section className="text-center mb-24">
+        <h2 className="mb-4 text-3xl font-bold">{t('helpTitle')}</h2>
+        <p className="mb-6 text-lg text-gray-600">{t('helpDescription')}</p>
+        <Link
+          href="/booking"
+          className="inline-block rounded-lg bg-blue-600 px-6 py-3 font-semibold text-white transition hover:bg-blue-700"
+        >
+          {t('bookCta')}
+        </Link>
+      </section>
+    </main>
+  );
+}

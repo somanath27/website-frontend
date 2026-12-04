@@ -15,7 +15,11 @@ export const BUSINESS_INFO = {
 export const SERVICE_AREAS = [
   { id: 'soro', name: 'Soro', type: 'city' },
   { id: 'balasore', name: 'Balasore', type: 'district' },
-  { id: 'nearby-villages', name: 'Nearby Villages & Rural Areas', type: 'region' },
+  {
+    id: 'nearby-villages',
+    name: 'Nearby Villages & Rural Areas',
+    type: 'region',
+  },
 ];
 
 export const BRANDS = {
@@ -33,7 +37,8 @@ export const SERVICES = [
   {
     id: 'ro-repair',
     name: 'RO Repair',
-    description: 'Troubleshooting and repair assistance for water purifier issues',
+    description:
+      'Troubleshooting and repair assistance for water purifier issues',
     category: 'ro',
   },
   {

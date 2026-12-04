@@ -1,5 +1,6 @@
 import Image from 'next/image';
-import Link from 'next/link';
+import { useTranslations } from 'next-intl';
+import { Link } from '@/i18n/navigation';
 import { CheckCircle2, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { BUSINESS_INFO } from '@/data/constants';
 
@@ -23,6 +24,7 @@ const whatsappLink = (text: string) => {
 };
 
 export default function LocalLanding({ config }: { config: LandingConfig }) {
+  const t = useTranslations('localLanding');
   const waHero = whatsappLink(config.whatsappMessage);
   const schema = [
     {
@@ -78,7 +80,8 @@ export default function LocalLanding({ config }: { config: LandingConfig }) {
                 href={`tel:${BUSINESS_INFO.phone}`}
                 className="inline-flex items-center justify-center gap-2 rounded-lg bg-white px-6 py-3 font-semibold text-blue-700 hover:bg-blue-50"
               >
-                <Phone size={20} /> Call {BUSINESS_INFO.phone}
+                <Phone size={20} />{' '}
+                {t('callPhone', { phone: BUSINESS_INFO.phone })}
               </a>
               <a
                 href={waHero}
@@ -86,11 +89,11 @@ export default function LocalLanding({ config }: { config: LandingConfig }) {
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-lg bg-green-500 px-6 py-3 font-semibold text-white hover:bg-green-600"
               >
-                <MessageCircle size={20} /> WhatsApp Booking
+                <MessageCircle size={20} /> {t('whatsappBooking')}
               </a>
             </div>
             <p className="mt-6 flex items-center gap-2 text-sm text-blue-100">
-              <MapPin size={16} /> Serving Soro, Balasore and nearby villages
+              <MapPin size={16} /> {t('servingAreas')}
             </p>
           </div>
           <div className="relative aspect-[4/3] overflow-hidden rounded-3xl bg-white shadow-2xl">
@@ -109,7 +112,7 @@ export default function LocalLanding({ config }: { config: LandingConfig }) {
       {/* Services */}
       <section className="mx-auto max-w-7xl px-4 py-16">
         <h2 className="text-center text-3xl font-bold text-gray-900">
-          What we offer
+          {t('whatWeOffer')}
         </h2>
         <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {config.services.map((s) => (
@@ -127,7 +130,7 @@ export default function LocalLanding({ config }: { config: LandingConfig }) {
                 rel="noopener noreferrer"
                 className="mt-4 inline-flex font-semibold text-green-600 hover:text-green-700"
               >
-                Book this service →
+                {t('bookService')}
               </a>
             </div>
           ))}
@@ -139,7 +142,7 @@ export default function LocalLanding({ config }: { config: LandingConfig }) {
         <div className="mx-auto grid max-w-7xl gap-10 px-4 md:grid-cols-2">
           <div>
             <h2 className="text-3xl font-bold text-gray-900">
-              Why choose Saraswati Enterprises
+              {t('whyChoose')}
             </h2>
             <ul className="mt-6 space-y-3">
               {config.benefits.map((b) => (
@@ -154,24 +157,23 @@ export default function LocalLanding({ config }: { config: LandingConfig }) {
             </ul>
           </div>
           <div className="rounded-2xl bg-blue-50 p-8">
-            <h2 className="text-2xl font-bold text-gray-900">Areas we serve</h2>
+            <h2 className="text-2xl font-bold text-gray-900">
+              {t('areasWeServe')}
+            </h2>
             <ul className="mt-5 space-y-3 text-gray-700">
               <li className="flex items-center gap-2">
-                <MapPin size={18} className="text-blue-600" /> Soro town
+                <MapPin size={18} className="text-blue-600" /> {t('soroTown')}
               </li>
               <li className="flex items-center gap-2">
-                <MapPin size={18} className="text-blue-600" /> Balasore city and
-                district
+                <MapPin size={18} className="text-blue-600" />{' '}
+                {t('balasoreDistrict')}
               </li>
               <li className="flex items-center gap-2">
-                <MapPin size={18} className="text-blue-600" /> Nearby villages
-                and rural areas
+                <MapPin size={18} className="text-blue-600" />{' '}
+                {t('nearbyVillages')}
               </li>
             </ul>
-            <p className="mt-6 text-sm text-gray-600">
-              Not sure if we reach your village? Call or WhatsApp us with your
-              location.
-            </p>
+            <p className="mt-6 text-sm text-gray-600">{t('notSure')}</p>
           </div>
         </div>
       </section>
@@ -179,7 +181,7 @@ export default function LocalLanding({ config }: { config: LandingConfig }) {
       {/* FAQ */}
       <section className="mx-auto max-w-3xl px-4 py-16">
         <h2 className="text-center text-3xl font-bold text-gray-900">
-          Frequently asked questions
+          {t('faqTitle')}
         </h2>
         <div className="mt-8 space-y-4">
           {config.faqs.map((f) => (
@@ -199,16 +201,14 @@ export default function LocalLanding({ config }: { config: LandingConfig }) {
       {/* Final CTA */}
       <section className="mx-auto max-w-5xl px-4">
         <div className="rounded-3xl bg-gradient-to-r from-blue-600 to-indigo-600 p-10 text-center text-white shadow-xl">
-          <h2 className="text-3xl font-bold">Book your visit today</h2>
-          <p className="mt-3 text-blue-100">
-            Call, WhatsApp us, or browse our products first.
-          </p>
+          <h2 className="text-3xl font-bold">{t('bookVisitToday')}</h2>
+          <p className="mt-3 text-blue-100">{t('ctaDescription')}</p>
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
             <a
               href={`tel:${BUSINESS_INFO.phone}`}
               className="rounded-lg bg-white px-6 py-3 font-semibold text-blue-700 hover:bg-blue-50"
             >
-              Call {BUSINESS_INFO.phone}
+              {t('callPhone', { phone: BUSINESS_INFO.phone })}
             </a>
             <a
               href={waHero}
@@ -216,7 +216,7 @@ export default function LocalLanding({ config }: { config: LandingConfig }) {
               rel="noopener noreferrer"
               className="rounded-lg bg-green-500 px-6 py-3 font-semibold text-white hover:bg-green-600"
             >
-              WhatsApp Us
+              {t('whatsappUs')}
             </a>
             <Link
               href={config.primaryLink.href}

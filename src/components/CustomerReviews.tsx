@@ -3,42 +3,40 @@
 import { motion } from 'framer-motion';
 import Image from 'next/image';
 import { Star } from 'lucide-react';
+import { useTranslations } from 'next-intl';
 import generateKey from '@/utils/generateKey';
 
-const reviews = [
-  {
-    name: 'Suman Sahu',
-    comment:
-      'Amazing service! The technician was punctual and very professional. My RO is working like new again.',
-    avatar: '/assets/images/user1.jpg',
-    rating: 5,
-  },
-  {
-    name: 'Pooja Patel',
-    comment:
-      'Fast response and genuine spare parts used. I would highly recommend their service!',
-    avatar: '/assets/images/user2.jpg',
-    rating: 4,
-  },
-  {
-    name: 'Ravi Kumar',
-    comment:
-      'Booking was easy and the technician explained everything clearly. Very satisfied!',
-    avatar: '/assets/images/user3.jpg',
-    rating: 5,
-  },
-];
-
 export default function CustomerReviews() {
+  const t = useTranslations('customerReviews');
+  const reviews = [
+    {
+      name: 'Suman Sahu',
+      comment: t('review1'),
+      avatar: '/assets/images/user1.jpg',
+      rating: 5,
+    },
+    {
+      name: 'Pooja Patel',
+      comment: t('review2'),
+      avatar: '/assets/images/user2.jpg',
+      rating: 4,
+    },
+    {
+      name: 'Ravi Kumar',
+      comment: t('review3'),
+      avatar: '/assets/images/user3.jpg',
+      rating: 5,
+    },
+  ];
+
   return (
     <section className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-blue-50 to-white">
       <div className="max-w-7xl mx-auto text-center mb-12">
         <h2 className="text-4xl sm:text-5xl font-bold text-indigo-800 mb-4">
-          What Our Customers Say
+          {t('title')}
         </h2>
         <p className="text-gray-600 text-base sm:text-lg max-w-2xl mx-auto">
-          Hear directly from our satisfied customers who trust us to keep their
-          water safe and pure.
+          {t('subtitle')}
         </p>
       </div>
 

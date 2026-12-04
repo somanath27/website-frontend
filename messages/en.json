@@ -1,0 +1,427 @@
+{
+  "navigation": {
+    "home": "Home",
+    "waterPurifiers": "Water Purifiers",
+    "kitchenChimneys": "Kitchen Chimneys",
+    "roServices": "RO Services",
+    "aboutUs": "About Us",
+    "contactUs": "Contact Us",
+    "privacyPolicy": "Privacy Policy",
+    "termsConditions": "Terms & Conditions",
+    "about": "About Us",
+    "book_now": "Book Now",
+    "book_service": "Book Service",
+    "call_now": "Call Now",
+    "contact": "Contact",
+    "kitchen_chimneys": "Kitchen Chimneys",
+    "ro_services": "RO Services",
+    "water_purifiers": "Water Purifiers",
+    "whatsapp": "WhatsApp"
+  },
+  "common": {
+    "callNow": "Call Now",
+    "enquireWhatsApp": "Enquire on WhatsApp",
+    "bookService": "Book a Service",
+    "bookNow": "Book Now",
+    "learnMore": "Learn More",
+    "getStarted": "Get Started",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address"
+  },
+  "home": {
+    "heroTitle": "Clean Water for Every Home",
+    "heroSubtitle": "Professional RO water purifier sales, installation, and maintenance in Soro, Balasore, and nearby areas of Odisha",
+    "heroButton": "Explore Services",
+    "servicesTitle": "Our Services",
+    "productsTitle": "Our Products",
+    "whyChooseUs": "Why Choose Us?",
+    "testimonials": "What Our Customers Say",
+    "book_service": "Book Service",
+    "call_now": "Call Now",
+    "chimney_cleaning": "Chimney Cleaning",
+    "chimney_cleaning_desc": "Deep cleaning service for your kitchen chimney",
+    "chimney_installation": "Chimney Installation",
+    "chimney_installation_desc": "Professional kitchen chimney installation",
+    "chimney_maintenance": "Chimney Maintenance",
+    "chimney_maintenance_desc": "Regular maintenance service",
+    "chimney_services_desc": "Explore our complete chimney services",
+    "chimney_services_title": "Chimney Services",
+    "chimneys_desc": "Modern kitchen chimney solutions",
+    "chimneys_title": "Kitchen Chimneys",
+    "cta_desc": "Contact us today and get clean water",
+    "cta_title": "Contact Us Today",
+    "learn_more_chimney": "Learn More",
+    "learn_more_ro": "Learn More",
+    "ro_services_desc": "Complete RO service solutions",
+    "ro_services_title": "RO Services",
+    "service_filter": "Service Filter",
+    "service_filter_desc": "Choose the service you need",
+    "service_installation": "Installation",
+    "service_installation_desc": "Professional installation service",
+    "service_maintenance": "Maintenance",
+    "service_maintenance_desc": "Regular maintenance",
+    "service_repair": "Repair",
+    "service_repair_desc": "Quick repair service",
+    "view_all_chimneys": "View All Chimneys",
+    "view_all_purifiers": "View All Purifiers",
+    "water_purifiers_desc": "Clean and safe drinking water",
+    "water_purifiers_title": "Water Purifiers",
+    "whatsapp_now": "WhatsApp Now",
+    "whatsappServiceMessage": "Hi, I'm interested in {service}"
+  },
+  "products": {
+    "waterPurifiers": {
+      "title": "Water Purifiers",
+      "heading": "Find the right water purifier for your home",
+      "description": "KENT, Livpure and Kenstar purifiers, with installation, repair and maintenance across Soro, Balasore and nearby villages.",
+      "discountPrefix": "Special Offer: Up to",
+      "discountHighlight": "40% OFF",
+      "discountSuffix": "on selected water purifiers!",
+      "enquireWhatsApp": "Enquire on WhatsApp",
+      "callPhone": "Call {phone}",
+      "whatsappMessage": "Hello, I'd like help choosing a water purifier"
+    },
+    "kitchenChimneys": {
+      "title": "Kitchen Chimneys",
+      "heading": "Hindware kitchen chimneys for a cleaner kitchen",
+      "description": "Chimneys that clear smoke, grease and odour, with installation, cleaning and repair in Soro, Balasore and nearby villages.",
+      "discountPrefix": "Special Offer: Up to",
+      "discountHighlight": "40% OFF",
+      "discountSuffix": "on selected kitchen chimneys!",
+      "enquireWhatsApp": "Enquire on WhatsApp",
+      "callPhone": "Call {phone}",
+      "whatsappMessage": "Hello, I'd like help choosing a kitchen chimney"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "getInTouch": "Get in Touch",
+    "description": "Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Message",
+    "send": "Send Message",
+    "intro": "Have a question or need support? Fill in the form below or reach out via WhatsApp—our team will respond as soon as possible.",
+    "namePlaceholder": "Your Name",
+    "emailPlaceholder": "Your Email",
+    "subjectPlaceholder": "Subject",
+    "messagePlaceholder": "Your Message",
+    "sending": "Sending...",
+    "successMessage": "Thank you! Your message has been sent.",
+    "errorMessage": "Oops! Something went wrong. Please try again.",
+    "otherWays": "Other Ways to Connect"
+  },
+  "footer": {
+    "brandDesc": "Trusted RO sales, installation and service in Soro, Balasore and nearby villages.",
+    "callNow": "📞 Call Now",
+    "contactUs": "Contact Us",
+    "location": "Soro, Odisha, India",
+    "quickLinks": "Quick Links",
+    "home": "Home",
+    "aboutUs": "About Us",
+    "services": "Services",
+    "contact": "Contact",
+    "legal": "Legal",
+    "privacyPolicy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "ourLocation": "Our Location",
+    "mapTitle": "Saraswati Enterprises Location",
+    "rights": "All rights reserved.",
+    "logoAlt": "RO Service Logo"
+  },
+  "header": {
+    "call": "Call now",
+    "waLabel": "Chat on WhatsApp",
+    "waMsg": "Hello, I'm interested in your products/services",
+    "open": "Open menu",
+    "close": "Close menu",
+    "logoAlt": "Saraswati Enterprises Logo"
+  },
+  "carousel": {
+    "slide1": {
+      "alt": "KENT Grand Star water purifier",
+      "eyebrow": "KENT · Livpure · Kenstar",
+      "title": "Find the Right Water Purifier for Your Home",
+      "point1": "Sales & support in Soro & Balasore",
+      "point2": "Installation & lifetime support",
+      "point3": "Quality spare parts",
+      "primaryCta": "Explore Water Purifiers",
+      "secondaryCta": "WhatsApp Us",
+      "whatsappMessage": "Hi, I'm interested in water purifiers"
+    },
+    "slide2": {
+      "alt": "Hindware kitchen chimneys",
+      "eyebrow": "Hindware Kitchen Chimneys",
+      "title": "A Smoke-Free Kitchen, Every Day",
+      "point1": "BLDC motors with low power use",
+      "point2": "Auto-clean and filter-friendly models",
+      "point3": "Installation & cleaning in Soro",
+      "primaryCta": "Explore Chimneys",
+      "secondaryCta": "Get a Free Consultation",
+      "whatsappMessage": "Hi, I'm interested in kitchen chimneys"
+    },
+    "slide3": {
+      "alt": "RO water purifier installation and service",
+      "eyebrow": "RO Service & Repair",
+      "title": "Reliable RO Service at Your Doorstep",
+      "point1": "Installation, repair & AMC",
+      "point2": "Serving Soro & nearby villages",
+      "point3": "Quick response from local technicians",
+      "primaryCta": "Book RO Service",
+      "secondaryCta": "Call {phone}"
+    },
+    "whatsapp": "WhatsApp",
+    "helpMessage": "Hello, I need help",
+    "showSlide": "Show slide {number}"
+  },
+  "productCard": {
+    "whatsappMessage": "Hello Saraswati Enterprises, I'm interested in the {brand} {model}. Please share the price, availability and installation details.",
+    "photoComingSoon": "Photo coming soon",
+    "contactPrice": "Contact us for price & availability",
+    "whatsapp": "WhatsApp",
+    "call": "Call",
+    "viewDetails": "View Details"
+  },
+  "services": {
+    "title": "Water Purifier Services",
+    "tagline": "We Keep Your Purifier at its Best!",
+    "intro": "Regular service is essential to keep your water purifier running efficiently and effectively. Our routine services include filter replacement, cleaning, and system diagnostics to ensure your purifier continues to provide high-quality water.",
+    "installation": {
+      "title": "Installation",
+      "description": "Professional RO system installation for optimal performance and safety."
+    },
+    "regular": {
+      "title": "Regular Service",
+      "description": "Routine maintenance including filter replacement, cleaning & diagnostics."
+    },
+    "clients": {
+      "title": "Thousands of Happy Clients",
+      "description": "Trusted by households & offices across the region for over 10 years."
+    },
+    "page": {
+      "heroTitle": "Our RO Services",
+      "heroDescription": "We offer a full range of RO water purifier services designed to keep your water safe, clean, and refreshing.",
+      "items": {
+        "installation": {
+          "title": "RO Installation",
+          "description": "Quick and professional installation of new RO systems for homes and offices."
+        },
+        "maintenance": {
+          "title": "RO Maintenance",
+          "description": "Regular cleaning and maintenance to ensure your purifier performs efficiently."
+        },
+        "filter": {
+          "title": "Filter Replacement",
+          "description": "Genuine filters replaced at recommended intervals to maintain water purity."
+        },
+        "repair": {
+          "title": "RO Repair",
+          "description": "Fix issues with pressure, leakage, and taste by certified technicians."
+        }
+      },
+      "helpTitle": "Need Help With Your RO System?",
+      "helpDescription": "Whether it's an urgent repair or routine maintenance, our team is ready to help you today.",
+      "bookCta": "Book a Service"
+    }
+  },
+  "about": {
+    "pageTitle": "About Saraswati Enterprises",
+    "headline": "Reliable Water Purifier Services at Your Doorstep",
+    "experience": "10 Years of Experience",
+    "intro": "At Saraswati Enterprises Ro, we are committed to providing exceptional water purifier services. With years of experience in the industry, our team of certified technicians is dedicated to ensuring your water is always pure and safe. We pride ourselves on our customer-centric approach and strive to exceed your expectations with every service.",
+    "readMore": "Read More",
+    "card1": {
+      "title": "Expert RO Technicians",
+      "description": "Our certified professionals are trained to handle all brands and models of RO systems, ensuring top-quality service every time."
+    },
+    "card2": {
+      "title": "Genuine Products & Spares",
+      "description": "We use 100% genuine RO spare parts to enhance the durability and performance of your system."
+    },
+    "card3": {
+      "title": "Quick & Easy Booking",
+      "description": "Schedule your RO service in just a few taps, with same-day service availability in most areas."
+    }
+  },
+  "aboutPage": {
+    "hero": {
+      "title": "Pure Water, Pure Life",
+      "description": "We’re on a mission to keep every home in Odisha hydrated with clean, safe and affordable drinking water through reliable RO services.",
+      "bookService": "Book a Service"
+    },
+    "mission": {
+      "imageAlt": "Our Mission",
+      "title": "Our Mission",
+      "paragraph1": "Access to pure water is not a luxury—it's a fundamental right. By combining cutting‑edge purification technology with heartfelt local service, we safeguard the health of families across Odisha’s cities and villages.",
+      "paragraph2": "Certified technicians, genuine parts and a passion for excellence power everything we do—from installation and repair to annual maintenance plans.",
+      "paragraph3": "Thousands of households already trust us. We’re committed to continuing innovation, transparent pricing and lasting relationships—one clean glass at a time."
+    },
+    "impact": {
+      "title": "Our Impact",
+      "customers": "Happy Customers",
+      "services": "RO Services Completed",
+      "years": "Years of Experience"
+    },
+    "whyUs": {
+      "title": "Why Choose Us",
+      "technicians": {
+        "title": "Experienced Technicians",
+        "description": "Our certified experts ensure timely and professional service."
+      },
+      "pricing": {
+        "title": "Transparent Pricing",
+        "description": "Fair, upfront rates with no hidden costs."
+      },
+      "support": {
+        "title": "7‑Day Support",
+        "description": "Friendly assistance, whenever you need it."
+      }
+    },
+    "testimonials": {
+      "title": "What Our Clients Say",
+      "rahul": "Excellent service! My RO system works perfectly now. Highly recommended!",
+      "pooja": "Technicians are professional and quick. Very happy with the service.",
+      "amit": "Affordable and reliable RO maintenance. I’ll use them again!"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "howOften": {
+        "question": "How often should I service my RO purifier?",
+        "answer": "It is recommended to service your RO purifier every 6 to 12 months."
+      },
+      "genuineFilters": {
+        "question": "Do you provide genuine filters?",
+        "answer": "Yes, we only use certified and high‑quality RO filters."
+      },
+      "warranty": {
+        "question": "Is there a warranty on your service?",
+        "answer": "Yes, all our services come with a 30‑day satisfaction warranty."
+      }
+    },
+    "cta": {
+      "title": "Need RO Service Today?",
+      "description": "Book a service with us now and enjoy hassle‑free clean water delivered to your doorstep.",
+      "bookNow": "Book Now"
+    }
+  },
+  "customerReviews": {
+    "title": "What Our Customers Say",
+    "subtitle": "Hear directly from our satisfied customers who trust us to keep their water safe and pure.",
+    "review1": "Amazing service! The technician was punctual and very professional. My RO is working like new again.",
+    "review2": "Fast response and genuine spare parts used. I would highly recommend their service!",
+    "review3": "Booking was easy and the technician explained everything clearly. Very satisfied!"
+  },
+  "floatingActions": {
+    "call": "Call Now",
+    "whatsappChat": "Chat on WhatsApp",
+    "whatsappMessage": "Hi Rakesh, I want RO service at my location.",
+    "scrollTop": "Scroll to Top"
+  },
+  "signOut": {
+    "button": "Sign Out"
+  },
+  "localLanding": {
+    "callPhone": "Call {phone}",
+    "whatsappBooking": "WhatsApp Booking",
+    "servingAreas": "Serving Soro, Balasore and nearby villages",
+    "whatWeOffer": "What we offer",
+    "bookService": "Book this service →",
+    "whyChoose": "Why choose Saraswati Enterprises",
+    "areasWeServe": "Areas we serve",
+    "soroTown": "Soro town",
+    "balasoreDistrict": "Balasore city and district",
+    "nearbyVillages": "Nearby villages and rural areas",
+    "notSure": "Not sure if we reach your village? Call or WhatsApp us with your location.",
+    "faqTitle": "Frequently asked questions",
+    "bookVisitToday": "Book your visit today",
+    "ctaDescription": "Call, WhatsApp us, or browse our products first.",
+    "whatsappUs": "WhatsApp Us"
+  },
+  "businessCard": {
+    "proprietor": "Proprietor:",
+    "qrAlt": "QR Code",
+    "addressLine1": "Infront of Cosmo Bazzar, Uttareswar",
+    "addressLine2": "Soro, Balasore, Odisha, India"
+  },
+  "productsPage": {
+    "heading": "Our Products",
+    "description": "Choose a category to compare models, features and warranty details.",
+    "waterPurifiersTitle": "Water Purifiers",
+    "waterPurifiersBlurb": "KENT, Livpure and Kenstar RO, UV and UF purifiers for home drinking water.",
+    "kitchenChimneysTitle": "Kitchen Chimneys",
+    "kitchenChimneysBlurb": "Hindware BLDC and auto-clean chimneys for a smoke-free kitchen.",
+    "viewProducts": "View products"
+  },
+  "productActions": {
+    "enquireWhatsApp": "Enquire on WhatsApp",
+    "callForDetails": "Call for Details",
+    "whatsappUs": "WhatsApp Us",
+    "callNow": "Call Now"
+  },
+  "productDetail": {
+    "home": "Home",
+    "products": "Products",
+    "noImage": "No Image",
+    "categoryLabel": "Category",
+    "warranty": "Warranty",
+    "specifications": "Specifications",
+    "keyFeatures": "Key Features",
+    "aboutProduct": "About This Product",
+    "ourServices": "Our Services",
+    "faqHeading": "Frequently Asked Questions",
+    "faqAreaQuestion": "Is doorstep service available in my area?",
+    "faqAreaAnswer": "We serve Soro town, nearby areas, villages, and surrounding regions in Balasore. Contact us with your location to confirm availability.",
+    "viewDetails": "View Details",
+    "installationTitle": "Professional Installation",
+    "repairTitle": "Repair & Troubleshooting",
+    "repairDescription": "Fast doorstep service",
+    "spareTitle": "Spare Parts",
+    "spareDescription": "Genuine components available"
+  },
+  "waterPurifierDetail": {
+    "tagline": "Premium water purification for your home",
+    "capacityLabel": "Capacity",
+    "flowRateLabel": "Flow Rate",
+    "priceNote": "For the latest price, availability, and installation details",
+    "whatsappMessage": "Hello, I'm interested in the {model}. Please share the price, warranty, and installation details.",
+    "aboutParagraph1": "The {model} from {brand} is a high-quality water purification system designed to meet the needs of modern households. With a capacity of {capacity}, it delivers clean, safe drinking water for your family.",
+    "aboutParagraph2": "Our team at Saraswati Enterprises provides professional installation, maintenance, and repair services for this product in Soro, Balasore, and nearby villages.",
+    "installationDescription": "Expert setup and testing",
+    "maintenanceTitle": "Regular Maintenance",
+    "maintenanceDescription": "Filter replacement & cleaning",
+    "relatedProducts": "Related {brand} Products",
+    "faqWarrantyQuestion": "What is the warranty period?",
+    "faqWarrantyAnswer": "Warranty details vary by product and purchase date. Contact us for verification of your specific unit's warranty coverage.",
+    "faqInstallationQuestion": "Do you provide installation service?",
+    "faqInstallationAnswer": "Yes! We provide professional installation at your doorstep in Soro, Balasore, and nearby villages. Enquire for details and scheduling.",
+    "faqFilterQuestion": "How often should filters be replaced?",
+    "faqFilterAnswer": "Filter replacement frequency depends on water quality and usage. Typically every 6-12 months. Our team will guide you on the best maintenance schedule.",
+    "readyTitle": "Ready to Get Started?",
+    "readyDescription": "Contact Saraswati Enterprises for installation, pricing, and service inquiries",
+    "ctaMessage": "Hi, I'm interested in the {model}. Please send me details."
+  },
+  "kitchenChimneyDetail": {
+    "tagline": "Modern kitchen chimney for a clean, fresh cooking space",
+    "capacityLabel": "Size",
+    "flowRateLabel": "Suction Capacity",
+    "priceNote": "For the latest price, available sizes, and installation details",
+    "whatsappMessage": "Hello, I'm interested in the {model}. Please share pricing, installation details, and available sizes.",
+    "aboutParagraph1": "The {model} from {brand} is a modern kitchen chimney designed to effectively manage cooking fumes, grease, and odours. Available in {capacity} sizes, it combines stylish design with powerful performance.",
+    "aboutParagraph2": "Our team at Saraswati Enterprises provides professional installation, maintenance, and repair services for this chimney model in Soro, Balasore, and nearby villages. Easy cleaning and low maintenance make it ideal for modern kitchens.",
+    "installationDescription": "Expert mounting and duct work",
+    "maintenanceTitle": "Cleaning & Maintenance",
+    "maintenanceDescription": "Regular filter and motor care",
+    "relatedProducts": "Related {brand} Chimneys",
+    "faqSizeQuestion": "What size chimney do I need?",
+    "faqSizeAnswer": "Chimney size (600mm, 750mm, or 900mm) depends on your kitchen width. Our experts can help you choose the right size for your kitchen layout.",
+    "faqInstallationQuestion": "Do you provide installation?",
+    "faqInstallationAnswer": "Yes! Professional installation with proper duct work is part of our service. We handle everything from mounting to testing. Available in Soro, Balasore, and nearby villages.",
+    "faqCleanQuestion": "How often should I clean the chimney?",
+    "faqCleanAnswer": "For filterless models, cleaning is recommended monthly or as needed. Our maintenance service can be scheduled at your convenience.",
+    "readyTitle": "Ready to Upgrade Your Kitchen?",
+    "readyDescription": "Contact Saraswati Enterprises for chimney sales, installation, and service",
+    "ctaMessage": "Hi, I'm interested in the {model}. Please send me details and pricing."
+  }
+}

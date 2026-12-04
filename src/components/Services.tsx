@@ -3,27 +3,7 @@
 import Image from 'next/image';
 import generateKey from '@/utils/generateKey';
 import { motion, Variants } from 'framer-motion';
-
-const services = [
-  {
-    title: 'Installation',
-    description:
-      'Professional RO system installation for optimal performance and safety.',
-    icon: '/assets/images/services.jpg',
-  },
-  {
-    title: 'Regular Service',
-    description:
-      'Routine maintenance including filter replacement, cleaning & diagnostics.',
-    icon: '/assets/images/installation.jpg',
-  },
-  {
-    title: 'Thousands of Happy Clients',
-    description:
-      'Trusted by households & offices across the region for over 10 years.',
-    icon: '/assets/images/happy-client.jpg',
-  },
-];
+import { useTranslations } from 'next-intl';
 
 const cardVariants: Variants = {
   hidden: { opacity: 0, y: 40 },
@@ -39,20 +19,36 @@ const cardVariants: Variants = {
 };
 
 export default function Services() {
+  const t = useTranslations('services');
+  const services = [
+    {
+      title: t('installation.title'),
+      description: t('installation.description'),
+      icon: '/assets/images/services.jpg',
+    },
+    {
+      title: t('regular.title'),
+      description: t('regular.description'),
+      icon: '/assets/images/installation.jpg',
+    },
+    {
+      title: t('clients.title'),
+      description: t('clients.description'),
+      icon: '/assets/images/happy-client.jpg',
+    },
+  ];
+
   return (
     <section className="w-full bg-gradient-to-b from-white to-blue-50 py-16 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto text-center">
         <h2 className="text-4xl sm:text-5xl font-bold text-indigo-800 mb-4">
-          Water Purifier Services
+          {t('title')}
         </h2>
         <p className="text-xl sm:text-2xl font-medium text-gray-700 mb-2">
-          We Keep Your Purifier at its Best!
+          {t('tagline')}
         </p>
         <p className="max-w-3xl mx-auto text-gray-600 text-base sm:text-lg mb-10">
-          Regular service is essential to keep your water purifier running
-          efficiently and effectively. Our routine services include filter
-          replacement, cleaning, and system diagnostics to ensure your purifier
-          continues to provide high-quality water.
+          {t('intro')}
         </p>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">

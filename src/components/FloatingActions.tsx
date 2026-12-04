@@ -3,8 +3,10 @@
 import { useEffect, useState } from 'react';
 import { ChevronUp, Phone, MessageCircle } from 'lucide-react';
 import { motion } from 'framer-motion';
+import { useTranslations } from 'next-intl';
 
 export default function FloatingActions() {
+  const t = useTranslations('floatingActions');
   const [showScroll, setShowScroll] = useState(false);
 
   useEffect(() => {
@@ -27,20 +29,20 @@ export default function FloatingActions() {
         initial={{ scale: 0 }}
         animate={{ scale: 1 }}
         whileHover={{ scale: 1.1 }}
-        title="Call Now"
+        title={t('call')}
       >
         <Phone size={20} />
       </motion.a>
 
       <motion.a
-        href={`https://wa.me/919439263319?text=${encodeURIComponent('Hi Rakesh, I want RO service at my location.')}`}
+        href={`https://wa.me/919439263319?text=${encodeURIComponent(t('whatsappMessage'))}`}
         target="_blank"
         rel="noopener noreferrer"
         className="bg-green-500 text-white p-3 rounded-full shadow-md hover:bg-green-600"
         initial={{ scale: 0 }}
         animate={{ scale: 1 }}
         whileHover={{ scale: 1.1 }}
-        title="Chat on WhatsApp"
+        title={t('whatsappChat')}
       >
         <MessageCircle size={20} />
       </motion.a>
@@ -53,7 +55,7 @@ export default function FloatingActions() {
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.3 }}
-          title="Scroll to Top"
+          title={t('scrollTop')}
         >
           <ChevronUp size={20} />
         </motion.button>
