@@ -1,11 +1,7 @@
 'use client';
 
-import Link from 'next/link';
-import {
-  MailIcon,
-  Phone,
-  MapPin,
-} from 'lucide-react';
+import { Link } from '@/i18n/navigation';
+import { MailIcon, Phone, MapPin } from 'lucide-react';
 import Image from 'next/image';
 
 export default function Footer() {

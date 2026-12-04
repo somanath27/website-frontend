@@ -4,7 +4,8 @@ export const generateLocalBusinessSchema = () => ({
   '@context': 'https://schema.org',
   '@type': 'LocalBusiness',
   name: BUSINESS_INFO.name,
-  description: 'Water purifier and kitchen chimney sales, installation & repair services',
+  description:
+    'Water purifier and kitchen chimney sales, installation & repair services',
   url: 'https://saraswatienterprises.net.in',
   telephone: BUSINESS_INFO.phone,
   email: BUSINESS_INFO.email,
@@ -70,7 +71,9 @@ export const generateServiceSchema = (service: {
   areaServed: service.area || 'IN',
 });
 
-export const generateBreadcrumbSchema = (items: Array<{ name: string; url?: string }>) => ({
+export const generateBreadcrumbSchema = (
+  items: Array<{ name: string; url?: string }>
+) => ({
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: items.map((item, idx) => ({

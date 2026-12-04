@@ -24,7 +24,11 @@ export default function ChimneysPage() {
       {/* Discount Banner - 100% Full Width - Outside Main */}
       <div className="fixed top-16 left-0 right-0 w-screen bg-gradient-to-r from-orange-600 to-orange-700 text-white py-3 text-center z-40">
         <p className="text-xs sm:text-sm md:text-base font-semibold leading-tight">
-          🎉 Special Offer: Up to <span className="text-base sm:text-lg md:text-xl font-bold">40% OFF</span> on selected kitchen chimneys!
+          🎉 Special Offer: Up to{' '}
+          <span className="text-base sm:text-lg md:text-xl font-bold">
+            40% OFF
+          </span>{' '}
+          on selected kitchen chimneys!
         </p>
       </div>
 

@@ -46,7 +46,9 @@ export function ProductDetailsCTA({
         href={whatsappUrl}
         className="bg-green-500 hover:bg-green-600 px-6 py-3 rounded-lg font-bold transition"
         onClick={() =>
-          trackEvent('click_whatsapp', { source: source || 'product-detail-cta' })
+          trackEvent('click_whatsapp', {
+            source: source || 'product-detail-cta',
+          })
         }
       >
         WhatsApp Us

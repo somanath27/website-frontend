@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import Link from 'next/link';
+import { Link } from '@/i18n/navigation';
 import { CheckCircle2, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { BUSINESS_INFO } from '@/data/constants';
 

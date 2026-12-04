@@ -24,7 +24,11 @@ export default function WaterPurifiersPage() {
       {/* Discount Banner - 100% Full Width - Outside Main */}
       <div className="fixed top-16 left-0 right-0 w-screen bg-gradient-to-r from-blue-600 to-blue-700 text-white py-3 text-center z-40">
         <p className="text-xs sm:text-sm md:text-base font-semibold leading-tight">
-          🎉 Special Offer: Up to <span className="text-base sm:text-lg md:text-xl font-bold">40% OFF</span> on selected water purifiers!
+          🎉 Special Offer: Up to{' '}
+          <span className="text-base sm:text-lg md:text-xl font-bold">
+            40% OFF
+          </span>{' '}
+          on selected water purifiers!
         </p>
       </div>
 
@@ -39,8 +43,8 @@ export default function WaterPurifiersPage() {
                 Find the right water purifier for your home
               </h1>
               <p className="mt-4 max-w-2xl text-lg text-gray-600">
-                KENT, Livpure and Kenstar purifiers, with installation, repair and
-                maintenance across Soro, Balasore and nearby villages.
+                KENT, Livpure and Kenstar purifiers, with installation, repair
+                and maintenance across Soro, Balasore and nearby villages.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a

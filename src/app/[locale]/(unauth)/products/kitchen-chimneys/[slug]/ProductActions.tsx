@@ -44,14 +44,17 @@ export function ProductDetailsCTA({
   source,
   colorTheme = 'amber',
 }: Omit<ProductActionsProps, 'productModel' | 'whatsappMessage'>) {
-  const whiteTextClass = colorTheme === 'amber' ? 'text-amber-700' : 'text-blue-600';
+  const whiteTextClass =
+    colorTheme === 'amber' ? 'text-amber-700' : 'text-blue-600';
   return (
     <div className="flex flex-col sm:flex-row gap-4 justify-center">
       <a
         href={whatsappUrl}
         className="bg-green-500 hover:bg-green-600 px-6 py-3 rounded-lg font-bold transition"
         onClick={() =>
-          trackEvent('click_whatsapp', { source: source || 'product-detail-cta' })
+          trackEvent('click_whatsapp', {
+            source: source || 'product-detail-cta',
+          })
         }
       >
         WhatsApp Us

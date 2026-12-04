@@ -1,20 +1,22 @@
-import {getRequestConfig} from 'next-intl/server';
+import { getRequestConfig } from 'next-intl/server';
 import enMessages from '../../messages/en.json';
 import odMessages from '../../messages/od.json';
+import { routing } from './routing';
 
-export const locales = ['en', 'od'] as const;
-export const defaultLocale = 'en' as const;
+export const { locales, defaultLocale } = routing;
 
 const messagesByLocale = {
   en: enMessages,
   od: odMessages,
 };
 
-export default getRequestConfig(async ({requestLocale}) => {
+export default getRequestConfig(async ({ requestLocale }) => {
   const requested = await requestLocale;
-  const locale = locales.includes(requested as any) ? requested! : defaultLocale;
+  const locale = locales.includes(requested as (typeof locales)[number])
+    ? (requested as (typeof locales)[number])
+    : defaultLocale;
   return {
     locale,
-    messages: messagesByLocale[locale as keyof typeof messagesByLocale],
+    messages: messagesByLocale[locale],
   };
 });

@@ -1,7 +1,7 @@
 'use client';
 
 import Carousel from '@/components/Carousel';
-import Link from 'next/link';
+import { Link } from '@/i18n/navigation';
 import { useTranslations } from 'next-intl';
 import products from '@/data/products.json';
 import getPhotoProducts from '@/utils/products';

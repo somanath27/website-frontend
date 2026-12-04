@@ -1,7 +1,7 @@
 'use client';
 
 import Image from 'next/image';
-import Link from 'next/link';
+import { Link } from '@/i18n/navigation';
 import { Product } from '@/types/product';
 import { BUSINESS_INFO } from '@/data/constants';
 import { MessageCircle, Phone, ArrowRight, Gauge, Wind } from 'lucide-react';
