@@ -301,7 +301,7 @@ export default function HomePage() {
               },
               {
                 q: 'How can I book RO servicing?',
-                a: 'You can call us at +91 94392 63319, message on WhatsApp, or fill the booking form on our website.',
+                a: 'You can call us at 09439263319, message on WhatsApp, or fill the booking form on our website.',
               },
               {
                 q: 'What is your service response time?',

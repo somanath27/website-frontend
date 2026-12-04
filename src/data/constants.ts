@@ -2,7 +2,7 @@ export const BUSINESS_INFO = {
   name: 'Saraswati Enterprises',
   phone: '094392 63319',
   phoneRaw: '9439263319',
-  whatsapp: '+91 94392 63319',
+  whatsapp: '09439263319',
   whatsappRaw: '919439263319',
   email: 'saraswatienterprises.ro@gmail.com',
   website: 'https://saraswatienterprises.net.in',

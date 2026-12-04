@@ -56,7 +56,7 @@
     "model": "Grand Star (example model)",
     "slug": "grand-star-example-model",
     "capacity": "Model-specific",
-    "suction": "20 L/hr (source listing)",
+    "suction": "20 L/hr",
     "features": [
       "RO+UV+UF+Alkaline+Copper+TDS control",
       "9L tank",
@@ -68,7 +68,7 @@
     "verificationNotes": "Verify exact SKU and warranty",
     "specifications": {
       "capacity": "Model-specific",
-      "suction": "20 L/hr (source listing)"
+      "suction": "20 L/hr"
     },
     "image": "/assets/images/products/web/kent-grand-star.jpg"
   },

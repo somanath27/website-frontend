@@ -25,6 +25,9 @@ export const metadata: Metadata = {
     'Water Purifier Repair',
     'Water Filter in Soro',
   ],
+  verification: {
+    google: '5pOCe9O1vEl5emqUl71-IwV5n_kQ3NyC-Q-IbMhxPq0',
+  },
   openGraph: {
     title: 'Saraswati Enterprises | Water Purifier Sales & Services',
     description:

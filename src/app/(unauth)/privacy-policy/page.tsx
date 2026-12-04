@@ -293,8 +293,8 @@ export default function PrivacyPolicy() {
                   </p>
                   <p>
                     <strong>Phone:</strong>{' '}
-                    <a href="tel:+919439263319" className="text-blue-600 hover:underline">
-                      +91 94392 63319
+                    <a href="tel:09439263319" className="text-blue-600 hover:underline">
+                      09439263319
                     </a>
                   </p>
                   <p>

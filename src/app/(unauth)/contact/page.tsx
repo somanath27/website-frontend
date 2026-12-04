@@ -139,10 +139,10 @@ export default function ContactPage() {
         <h2 className="mb-4 text-2xl font-bold">Other Ways to Connect</h2>
         <div className="flex flex-col items-center gap-4 md:flex-row md:justify-center">
           <Link
-            href="tel:+919439263319"
+            href="tel:09439263319"
             className="flex items-center gap-2 hover:underline"
           >
-            <PhoneCall className="h-5 w-5" /> +91&nbsp;94392&nbsp;63319
+            <PhoneCall className="h-5 w-5" /> 09439263319
           </Link>
           <Link
             href="mailto:somanathbarik0727@gmail.com"

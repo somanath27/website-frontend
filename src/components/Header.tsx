@@ -88,15 +88,25 @@ export default function Header() {
           </Link>
         </div>
 
-        {/* Mobile Menu Icon */}
-        <button
-          type="button"
-          onClick={() => setMenuOpen(!menuOpen)}
-          className="lg:hidden text-[#101010] focus:outline-none"
-          aria-label={menuOpen ? 'Close menu' : 'Open menu'}
-        >
-          {menuOpen ? <X size={28} /> : <Menu size={28} />}
-        </button>
+        {/* Mobile Phone & Menu */}
+        <div className="lg:hidden flex items-center gap-2">
+          <a
+            href={`tel:${BUSINESS_INFO.phone}`}
+            className="flex items-center gap-1 text-blue-600 hover:text-blue-700 transition text-xs font-semibold px-2 py-1.5 rounded hover:bg-blue-50"
+            title="Call now"
+          >
+            <PhoneCallIcon size={14} />
+            <span>{BUSINESS_INFO.phone}</span>
+          </a>
+          <button
+            type="button"
+            onClick={() => setMenuOpen(!menuOpen)}
+            className="text-[#101010] focus:outline-none"
+            aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+          >
+            {menuOpen ? <X size={28} /> : <Menu size={28} />}
+          </button>
+        </div>
       </div>
 
       {/* Mobile Menu */}

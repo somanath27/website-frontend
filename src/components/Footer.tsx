@@ -31,7 +31,7 @@ export default function Footer() {
           </p>
           {/* Mobile Call Button */}
           <a
-            href="tel:+919439263319"
+            href="tel:09439263319"
             className="inline-block md:hidden bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded-lg transition"
           >
             📞 Call Now
@@ -49,7 +49,7 @@ export default function Footer() {
               </span>
             </li>
             <li className="flex items-center gap-2">
-              <Phone size={16} /> +91 94392 63319
+              <Phone size={16} /> 09439263319
             </li>
             <li className="flex items-center gap-2">
               <MapPin size={16} /> Soro, Odisha, India

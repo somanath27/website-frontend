@@ -60,7 +60,7 @@ const config: LandingConfig = {
     {
       question: 'How do I book a visit?',
       answer:
-        'Call +91 94392 63319 or send a WhatsApp message describing the problem.',
+        'Call 09439263319 or send a WhatsApp message describing the problem.',
     },
   ],
 };

@@ -22,8 +22,8 @@ export default function FloatingActions() {
   return (
     <div className="fixed bottom-6 right-6 flex flex-col items-center space-y-4 z-50">
       <motion.a
-        href="tel:+919439263319"
-        className="bg-blue-600 text-white p-3 rounded-full shadow-md hover:bg-blue-700"
+        href="tel:09439263319"
+        className="bg-orange-600 text-white p-3 rounded-full shadow-md hover:bg-orange-700"
         initial={{ scale: 0 }}
         animate={{ scale: 1 }}
         whileHover={{ scale: 1.1 }}
