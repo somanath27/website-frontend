@@ -245,6 +245,67 @@
       "description": "Schedule your RO service in just a few taps, with same-day service availability in most areas."
     }
   },
+  "aboutPage": {
+    "hero": {
+      "title": "Pure Water, Pure Life",
+      "description": "We’re on a mission to keep every home in Odisha hydrated with clean, safe and affordable drinking water through reliable RO services.",
+      "bookService": "Book a Service"
+    },
+    "mission": {
+      "imageAlt": "Our Mission",
+      "title": "Our Mission",
+      "paragraph1": "Access to pure water is not a luxury—it's a fundamental right. By combining cutting‑edge purification technology with heartfelt local service, we safeguard the health of families across Odisha’s cities and villages.",
+      "paragraph2": "Certified technicians, genuine parts and a passion for excellence power everything we do—from installation and repair to annual maintenance plans.",
+      "paragraph3": "Thousands of households already trust us. We’re committed to continuing innovation, transparent pricing and lasting relationships—one clean glass at a time."
+    },
+    "impact": {
+      "title": "Our Impact",
+      "customers": "Happy Customers",
+      "services": "RO Services Completed",
+      "years": "Years of Experience"
+    },
+    "whyUs": {
+      "title": "Why Choose Us",
+      "technicians": {
+        "title": "Experienced Technicians",
+        "description": "Our certified experts ensure timely and professional service."
+      },
+      "pricing": {
+        "title": "Transparent Pricing",
+        "description": "Fair, upfront rates with no hidden costs."
+      },
+      "support": {
+        "title": "7‑Day Support",
+        "description": "Friendly assistance, whenever you need it."
+      }
+    },
+    "testimonials": {
+      "title": "What Our Clients Say",
+      "rahul": "Excellent service! My RO system works perfectly now. Highly recommended!",
+      "pooja": "Technicians are professional and quick. Very happy with the service.",
+      "amit": "Affordable and reliable RO maintenance. I’ll use them again!"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "howOften": {
+        "question": "How often should I service my RO purifier?",
+        "answer": "It is recommended to service your RO purifier every 6 to 12 months."
+      },
+      "genuineFilters": {
+        "question": "Do you provide genuine filters?",
+        "answer": "Yes, we only use certified and high‑quality RO filters."
+      },
+      "warranty": {
+        "question": "Is there a warranty on your service?",
+        "answer": "Yes, all our services come with a 30‑day satisfaction warranty."
+      }
+    },
+    "cta": {
+      "title": "Need RO Service Today?",
+      "description": "Book a service with us now and enjoy hassle‑free clean water delivered to your doorstep.",
+      "bookNow": "Book Now"
+    }
+  },
   "customerReviews": {
     "title": "What Our Customers Say",
     "subtitle": "Hear directly from our satisfied customers who trust us to keep their water safe and pure.",
