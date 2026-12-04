@@ -130,6 +130,10 @@ export default function Header() {
             ))}
           </nav>
 
+          <div className="mt-5">
+            <LanguageSwitcher />
+          </div>
+
           <div className="mt-5 grid grid-cols-2 gap-3">
             <a
               href={`tel:${BUSINESS_INFO.phone}`}
