@@ -1,7 +1,10 @@
 import Image from 'next/image';
+import { getTranslations } from 'next-intl/server';
 import { Mail, Phone, Globe, MapPin } from 'lucide-react';
 
-export default function BusinessCard() {
+export default async function BusinessCard() {
+  const t = await getTranslations('businessCard');
+
   return (
     <main className="min-h-screen flex flex-1 items-center justify-center px-4">
       <div className="relative w-full max-w-sm aspect-[1.8/1] bg-gradient-to-br from-blue-900 to-blue-600 text-white rounded-md shadow-2xl overflow-hidden p-6 flex flex-col justify-between">
@@ -13,7 +16,8 @@ export default function BusinessCard() {
               Saraswati Enterprises
             </h1>
             <p className="text-sm text-white/80 font-medium font-sans">
-              Proprietor: <span className="text-white">Rakesh Kumar Barik</span>
+              {t('proprietor')}{' '}
+              <span className="text-white">Rakesh Kumar Barik</span>
             </p>
           </div>
 
@@ -48,15 +52,15 @@ export default function BusinessCard() {
         <div className="text-xs mt-4 space-y-1 flex items-start gap-2 text-white/80 font-sans">
           <MapPin className="w-4 h-4 mt-0.5 shrink-0" />
           <div>
-            <p>Infront of Cosmo Bazzar, Uttareswar</p>
-            <p>Soro, Balasore, Odisha, India</p>
+            <p>{t('addressLine1')}</p>
+            <p>{t('addressLine2')}</p>
           </div>
         </div>
         {/* Logo or QR Code */}
         <div className="absolute bottom-4 right-4">
           <Image
             src="/assets/images/logo.png"
-            alt="QR Code"
+            alt={t('qrAlt')}
             width={60}
             height={60}
             className="rounded shadow-md"

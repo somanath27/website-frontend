@@ -67,7 +67,8 @@
     "view_all_purifiers": "View All Purifiers",
     "water_purifiers_desc": "Clean and safe drinking water",
     "water_purifiers_title": "Water Purifiers",
-    "whatsapp_now": "WhatsApp Now"
+    "whatsapp_now": "WhatsApp Now",
+    "whatsappServiceMessage": "Hi, I'm interested in {service}"
   },
   "products": {
     "waterPurifiers": {
@@ -91,7 +92,16 @@
     "email": "Email",
     "phone": "Phone",
     "message": "Message",
-    "send": "Send Message"
+    "send": "Send Message",
+    "intro": "Have a question or need support? Fill in the form below or reach out via WhatsApp—our team will respond as soon as possible.",
+    "namePlaceholder": "Your Name",
+    "emailPlaceholder": "Your Email",
+    "subjectPlaceholder": "Subject",
+    "messagePlaceholder": "Your Message",
+    "sending": "Sending...",
+    "successMessage": "Thank you! Your message has been sent.",
+    "errorMessage": "Oops! Something went wrong. Please try again.",
+    "otherWays": "Other Ways to Connect"
   },
   "footer": {
     "brandDesc": "Trusted RO sales, installation and service in Soro, Balasore and nearby villages.",
@@ -179,6 +189,31 @@
     "clients": {
       "title": "Thousands of Happy Clients",
       "description": "Trusted by households & offices across the region for over 10 years."
+    },
+    "page": {
+      "heroTitle": "Our RO Services",
+      "heroDescription": "We offer a full range of RO water purifier services designed to keep your water safe, clean, and refreshing.",
+      "items": {
+        "installation": {
+          "title": "RO Installation",
+          "description": "Quick and professional installation of new RO systems for homes and offices."
+        },
+        "maintenance": {
+          "title": "RO Maintenance",
+          "description": "Regular cleaning and maintenance to ensure your purifier performs efficiently."
+        },
+        "filter": {
+          "title": "Filter Replacement",
+          "description": "Genuine filters replaced at recommended intervals to maintain water purity."
+        },
+        "repair": {
+          "title": "RO Repair",
+          "description": "Fix issues with pressure, leakage, and taste by certified technicians."
+        }
+      },
+      "helpTitle": "Need Help With Your RO System?",
+      "helpDescription": "Whether it's an urgent repair or routine maintenance, our team is ready to help you today.",
+      "bookCta": "Book a Service"
     }
   },
   "about": {
@@ -232,5 +267,11 @@
     "bookVisitToday": "Book your visit today",
     "ctaDescription": "Call, WhatsApp us, or browse our products first.",
     "whatsappUs": "WhatsApp Us"
+  },
+  "businessCard": {
+    "proprietor": "Proprietor:",
+    "qrAlt": "QR Code",
+    "addressLine1": "Infront of Cosmo Bazzar, Uttareswar",
+    "addressLine2": "Soro, Balasore, Odisha, India"
   }
 }

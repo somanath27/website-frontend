@@ -2,36 +2,35 @@
 
 import { Link } from '@/i18n/navigation';
 import { motion } from 'framer-motion';
+import { useTranslations } from 'next-intl';
 import { Wrench, ShieldCheck, RefreshCw, Zap } from 'lucide-react';
 
-const services = [
-  {
-    title: 'RO Installation',
-    description:
-      'Quick and professional installation of new RO systems for homes and offices.',
-    icon: Wrench,
-  },
-  {
-    title: 'RO Maintenance',
-    description:
-      'Regular cleaning and maintenance to ensure your purifier performs efficiently.',
-    icon: RefreshCw,
-  },
-  {
-    title: 'Filter Replacement',
-    description:
-      'Genuine filters replaced at recommended intervals to maintain water purity.',
-    icon: ShieldCheck,
-  },
-  {
-    title: 'RO Repair',
-    description:
-      'Fix issues with pressure, leakage, and taste by certified technicians.',
-    icon: Zap,
-  },
-];
-
 export default function ServicesPage() {
+  const t = useTranslations('services.page');
+
+  const services = [
+    {
+      title: t('items.installation.title'),
+      description: t('items.installation.description'),
+      icon: Wrench,
+    },
+    {
+      title: t('items.maintenance.title'),
+      description: t('items.maintenance.description'),
+      icon: RefreshCw,
+    },
+    {
+      title: t('items.filter.title'),
+      description: t('items.filter.description'),
+      icon: ShieldCheck,
+    },
+    {
+      title: t('items.repair.title'),
+      description: t('items.repair.description'),
+      icon: Zap,
+    },
+  ];
+
   return (
     <main className="mx-auto mt-40 max-w-7xl px-4 text-[#101010]">
       <section className="text-center mb-20">
@@ -41,7 +40,7 @@ export default function ServicesPage() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
-          Our RO Services
+          {t('heroTitle')}
         </motion.h1>
         <motion.p
           className="max-w-2xl mx-auto text-lg text-gray-600"
@@ -49,8 +48,7 @@ export default function ServicesPage() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
         >
-          We offer a full range of RO water purifier services designed to keep
-          your water safe, clean, and refreshing.
+          {t('heroDescription')}
         </motion.p>
       </section>
 
@@ -74,18 +72,13 @@ export default function ServicesPage() {
       </section>
 
       <section className="text-center mb-24">
-        <h2 className="mb-4 text-3xl font-bold">
-          Need Help With Your RO System?
-        </h2>
-        <p className="mb-6 text-lg text-gray-600">
-          Whether it&apos;s an urgent repair or routine maintenance, our team is
-          ready to help you today.
-        </p>
+        <h2 className="mb-4 text-3xl font-bold">{t('helpTitle')}</h2>
+        <p className="mb-6 text-lg text-gray-600">{t('helpDescription')}</p>
         <Link
           href="/booking"
           className="inline-block rounded-lg bg-blue-600 px-6 py-3 font-semibold text-white transition hover:bg-blue-700"
         >
-          Book a Service
+          {t('bookCta')}
         </Link>
       </section>
     </main>

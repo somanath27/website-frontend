@@ -3,10 +3,12 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from '@/i18n/navigation';
+import { useTranslations } from 'next-intl';
 import Image from 'next/image';
 import { Loader2, SendHorizonal, PhoneCall, Mail } from 'lucide-react';
 
 export default function ContactPage() {
+  const t = useTranslations('contact');
   const [form, setForm] = useState({
     name: '',
     email: '',
@@ -55,12 +57,9 @@ export default function ContactPage() {
         className="mb-12 text-center"
       >
         <h1 className="mb-4 text-4xl font-extrabold md:text-5xl">
-          Get in Touch
+          {t('getInTouch')}
         </h1>
-        <p className="mx-auto max-w-xl text-lg text-gray-600">
-          Have a question or need support? Fill in the form below or reach out
-          via WhatsApp—our team will respond as soon as possible.
-        </p>
+        <p className="mx-auto max-w-xl text-lg text-gray-600">{t('intro')}</p>
       </motion.section>
 
       <motion.form
@@ -75,7 +74,7 @@ export default function ContactPage() {
           <input
             type="text"
             name="name"
-            placeholder="Your Name"
+            placeholder={t('namePlaceholder')}
             value={form.name}
             onChange={handleChange}
             required
@@ -84,7 +83,7 @@ export default function ContactPage() {
           <input
             type="email"
             name="email"
-            placeholder="Your Email"
+            placeholder={t('emailPlaceholder')}
             value={form.email}
             onChange={handleChange}
             required
@@ -94,7 +93,7 @@ export default function ContactPage() {
         <input
           type="text"
           name="subject"
-          placeholder="Subject"
+          placeholder={t('subjectPlaceholder')}
           value={form.subject}
           onChange={handleChange}
           required
@@ -102,7 +101,7 @@ export default function ContactPage() {
         />
         <textarea
           name="message"
-          placeholder="Your Message"
+          placeholder={t('messagePlaceholder')}
           value={form.message}
           onChange={handleChange}
           required
@@ -111,14 +110,10 @@ export default function ContactPage() {
         />
 
         {status === 'success' && (
-          <p className="text-green-600">
-            Thank you! Your message has been sent.
-          </p>
+          <p className="text-green-600">{t('successMessage')}</p>
         )}
         {status === 'error' && (
-          <p className="text-red-600">
-            Oops! Something went wrong. Please try again.
-          </p>
+          <p className="text-red-600">{t('errorMessage')}</p>
         )}
 
         <button
@@ -131,12 +126,12 @@ export default function ContactPage() {
           ) : (
             <SendHorizonal className="h-5 w-5" />
           )}
-          {loading ? 'Sending...' : 'Send Message'}
+          {loading ? t('sending') : t('send')}
         </button>
       </motion.form>
 
       <section className="rounded-2xl bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 p-8 text-center text-white shadow-lg">
-        <h2 className="mb-4 text-2xl font-bold">Other Ways to Connect</h2>
+        <h2 className="mb-4 text-2xl font-bold">{t('otherWays')}</h2>
         <div className="flex flex-col items-center gap-4 md:flex-row md:justify-center">
           <Link
             href="tel:09439263319"

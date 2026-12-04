@@ -134,7 +134,7 @@ export default function HomePage() {
                   </h3>
                   <p className="text-sm text-gray-600 mb-4">{service.desc}</p>
                   <a
-                    href={`https://wa.me/${BUSINESS_INFO.whatsapp.replace(/\D/g, '')}?text=Hi, I'm interested in ${service.title}`}
+                    href={`https://wa.me/${BUSINESS_INFO.whatsapp.replace(/\D/g, '')}?text=${t('whatsappServiceMessage', { service: service.title })}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-block bg-green-500 text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-green-600 transition"
