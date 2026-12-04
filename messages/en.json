@@ -1,0 +1,63 @@
+{
+  "navigation": {
+    "home": "Home",
+    "waterPurifiers": "Water Purifiers",
+    "kitchenChimneys": "Kitchen Chimneys",
+    "roServices": "RO Services",
+    "aboutUs": "About Us",
+    "contactUs": "Contact Us",
+    "privacyPolicy": "Privacy Policy",
+    "termsConditions": "Terms & Conditions"
+  },
+  "common": {
+    "callNow": "Call Now",
+    "enquireWhatsApp": "Enquire on WhatsApp",
+    "bookService": "Book a Service",
+    "bookNow": "Book Now",
+    "learnMore": "Learn More",
+    "getStarted": "Get Started",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address"
+  },
+  "home": {
+    "heroTitle": "Clean Water for Every Home",
+    "heroSubtitle": "Professional RO water purifier sales, installation, and maintenance in Soro, Balasore, and nearby areas of Odisha",
+    "heroButton": "Explore Services",
+    "servicesTitle": "Our Services",
+    "productsTitle": "Our Products",
+    "whyChooseUs": "Why Choose Us?",
+    "testimonials": "What Our Customers Say"
+  },
+  "products": {
+    "waterPurifiers": {
+      "title": "Water Purifiers",
+      "heading": "Find the right water purifier for your home",
+      "description": "KENT, Livpure and Kenstar purifiers, with installation, repair and maintenance across Soro, Balasore and nearby villages.",
+      "discount": "Special Offer: Up to 40% OFF on selected water purifiers!"
+    },
+    "kitchenChimneys": {
+      "title": "Kitchen Chimneys",
+      "heading": "Hindware kitchen chimneys for a cleaner kitchen",
+      "description": "Chimneys that clear smoke, grease and odour, with installation, cleaning and repair in Soro, Balasore and nearby villages.",
+      "discount": "Special Offer: Up to 40% OFF on selected kitchen chimneys!"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "getInTouch": "Get in Touch",
+    "description": "Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Message",
+    "send": "Send Message"
+  },
+  "footer": {
+    "company": "Company",
+    "legal": "Legal",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved",
+    "designedBy": "Designed and developed with care"
+  }
+}
