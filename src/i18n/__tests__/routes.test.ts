@@ -48,10 +48,7 @@ describe.skipIf(!serverUp)('routes', () => {
     const internal = navLinks.filter(
       (h) => !h.startsWith('/_next') && !/\.(png|ico|webp|jpg|svg)$/.test(h)
     );
-    // The EN language switch link is the only allowed /en path
-    const englishLeaks = internal.filter(
-      (h) => (h === '/en' || h.startsWith('/en/')) && h !== '/en'
-    );
+    const englishLeaks = internal.filter((h) => h.startsWith('/en/'));
     expect(englishLeaks).toEqual([]);
   });
 });
