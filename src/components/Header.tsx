@@ -6,6 +6,7 @@ import { usePathname } from 'next/navigation';
 import { Menu, X, PhoneCallIcon, MessageCircle } from 'lucide-react';
 import Image from 'next/image';
 import { BUSINESS_INFO } from '@/data/constants';
+import LanguageSwitcher from './LanguageSwitcher';
 
 const navLinks = [
   { name: 'Home', href: '/' },
@@ -61,7 +62,8 @@ export default function Header() {
         </nav>
 
         {/* Desktop CTA */}
-        <div className="hidden md:flex items-center gap-3">
+        <div className="hidden md:flex items-center gap-4">
+          <LanguageSwitcher />
           <a
             href={`tel:${BUSINESS_INFO.phone}`}
             className="flex items-center gap-2 text-[#101010] font-medium hover:text-blue-600 transition"
