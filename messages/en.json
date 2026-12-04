@@ -118,5 +118,119 @@
     "open": "Open menu",
     "close": "Close menu",
     "logoAlt": "Saraswati Enterprises Logo"
+  },
+  "carousel": {
+    "slide1": {
+      "alt": "KENT Grand Star water purifier",
+      "eyebrow": "KENT · Livpure · Kenstar",
+      "title": "Find the Right Water Purifier for Your Home",
+      "point1": "Sales & support in Soro & Balasore",
+      "point2": "Installation & lifetime support",
+      "point3": "Quality spare parts",
+      "primaryCta": "Explore Water Purifiers",
+      "secondaryCta": "WhatsApp Us",
+      "whatsappMessage": "Hi, I'm interested in water purifiers"
+    },
+    "slide2": {
+      "alt": "Hindware kitchen chimneys",
+      "eyebrow": "Hindware Kitchen Chimneys",
+      "title": "A Smoke-Free Kitchen, Every Day",
+      "point1": "BLDC motors with low power use",
+      "point2": "Auto-clean and filter-friendly models",
+      "point3": "Installation & cleaning in Soro",
+      "primaryCta": "Explore Chimneys",
+      "secondaryCta": "Get a Free Consultation",
+      "whatsappMessage": "Hi, I'm interested in kitchen chimneys"
+    },
+    "slide3": {
+      "alt": "RO water purifier installation and service",
+      "eyebrow": "RO Service & Repair",
+      "title": "Reliable RO Service at Your Doorstep",
+      "point1": "Installation, repair & AMC",
+      "point2": "Serving Soro & nearby villages",
+      "point3": "Quick response from local technicians",
+      "primaryCta": "Book RO Service",
+      "secondaryCta": "Call {phone}"
+    },
+    "whatsapp": "WhatsApp",
+    "helpMessage": "Hello, I need help",
+    "showSlide": "Show slide {number}"
+  },
+  "productCard": {
+    "whatsappMessage": "Hello Saraswati Enterprises, I'm interested in the {brand} {model}. Please share the price, availability and installation details.",
+    "photoComingSoon": "Photo coming soon",
+    "contactPrice": "Contact us for price & availability",
+    "whatsapp": "WhatsApp",
+    "call": "Call",
+    "viewDetails": "View Details"
+  },
+  "services": {
+    "title": "Water Purifier Services",
+    "tagline": "We Keep Your Purifier at its Best!",
+    "intro": "Regular service is essential to keep your water purifier running efficiently and effectively. Our routine services include filter replacement, cleaning, and system diagnostics to ensure your purifier continues to provide high-quality water.",
+    "installation": {
+      "title": "Installation",
+      "description": "Professional RO system installation for optimal performance and safety."
+    },
+    "regular": {
+      "title": "Regular Service",
+      "description": "Routine maintenance including filter replacement, cleaning & diagnostics."
+    },
+    "clients": {
+      "title": "Thousands of Happy Clients",
+      "description": "Trusted by households & offices across the region for over 10 years."
+    }
+  },
+  "about": {
+    "pageTitle": "About Saraswati Enterprises",
+    "headline": "Reliable Water Purifier Services at Your Doorstep",
+    "experience": "10 Years of Experience",
+    "intro": "At Saraswati Enterprises Ro, we are committed to providing exceptional water purifier services. With years of experience in the industry, our team of certified technicians is dedicated to ensuring your water is always pure and safe. We pride ourselves on our customer-centric approach and strive to exceed your expectations with every service.",
+    "readMore": "Read More",
+    "card1": {
+      "title": "Expert RO Technicians",
+      "description": "Our certified professionals are trained to handle all brands and models of RO systems, ensuring top-quality service every time."
+    },
+    "card2": {
+      "title": "Genuine Products & Spares",
+      "description": "We use 100% genuine RO spare parts to enhance the durability and performance of your system."
+    },
+    "card3": {
+      "title": "Quick & Easy Booking",
+      "description": "Schedule your RO service in just a few taps, with same-day service availability in most areas."
+    }
+  },
+  "customerReviews": {
+    "title": "What Our Customers Say",
+    "subtitle": "Hear directly from our satisfied customers who trust us to keep their water safe and pure.",
+    "review1": "Amazing service! The technician was punctual and very professional. My RO is working like new again.",
+    "review2": "Fast response and genuine spare parts used. I would highly recommend their service!",
+    "review3": "Booking was easy and the technician explained everything clearly. Very satisfied!"
+  },
+  "floatingActions": {
+    "call": "Call Now",
+    "whatsappChat": "Chat on WhatsApp",
+    "whatsappMessage": "Hi Rakesh, I want RO service at my location.",
+    "scrollTop": "Scroll to Top"
+  },
+  "signOut": {
+    "button": "Sign Out"
+  },
+  "localLanding": {
+    "callPhone": "Call {phone}",
+    "whatsappBooking": "WhatsApp Booking",
+    "servingAreas": "Serving Soro, Balasore and nearby villages",
+    "whatWeOffer": "What we offer",
+    "bookService": "Book this service →",
+    "whyChoose": "Why choose Saraswati Enterprises",
+    "areasWeServe": "Areas we serve",
+    "soroTown": "Soro town",
+    "balasoreDistrict": "Balasore city and district",
+    "nearbyVillages": "Nearby villages and rural areas",
+    "notSure": "Not sure if we reach your village? Call or WhatsApp us with your location.",
+    "faqTitle": "Frequently asked questions",
+    "bookVisitToday": "Book your visit today",
+    "ctaDescription": "Call, WhatsApp us, or browse our products first.",
+    "whatsappUs": "WhatsApp Us"
   }
 }

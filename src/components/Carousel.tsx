@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import Image from 'next/image';
+import { useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import { CheckCircle2, MessageCircle, Phone } from 'lucide-react';
 import { BUSINESS_INFO } from '@/data/constants';
@@ -10,63 +11,6 @@ const whatsappUrl = (text: string) => {
   const number = BUSINESS_INFO.whatsapp.replace(/\D/g, '');
   return `https://wa.me/${number}?text=${encodeURIComponent(text)}`;
 };
-
-const slides = [
-  {
-    image: '/assets/images/products/web/kent-grand-star.jpg',
-    alt: 'KENT Grand Star water purifier',
-    eyebrow: 'KENT · Livpure · Kenstar',
-    title: 'Find the Right Water Purifier for Your Home',
-    points: [
-      'Sales & support in Soro & Balasore',
-      'Installation & lifetime support',
-      'Quality spare parts',
-    ],
-    ctaPrimary: {
-      text: 'Explore Water Purifiers',
-      href: '/products/water-purifiers',
-    },
-    ctaSecondary: {
-      text: 'WhatsApp Us',
-      href: whatsappUrl("Hi, I'm interested in water purifiers"),
-    },
-  },
-  {
-    image: '/assets/images/products/web/hindware-bldc-chimneys.jpg',
-    alt: 'Hindware kitchen chimneys',
-    eyebrow: 'Hindware Kitchen Chimneys',
-    title: 'A Smoke-Free Kitchen, Every Day',
-    points: [
-      'BLDC motors with low power use',
-      'Auto-clean and filter-friendly models',
-      'Installation & cleaning in Soro',
-    ],
-    ctaPrimary: {
-      text: 'Explore Chimneys',
-      href: '/products/kitchen-chimneys',
-    },
-    ctaSecondary: {
-      text: 'Get a Free Consultation',
-      href: whatsappUrl("Hi, I'm interested in kitchen chimneys"),
-    },
-  },
-  {
-    image: '/assets/images/products/web/kent-ro-water-purifiers.jpg',
-    alt: 'RO water purifier installation and service',
-    eyebrow: 'RO Service & Repair',
-    title: 'Reliable RO Service at Your Doorstep',
-    points: [
-      'Installation, repair & AMC',
-      'Serving Soro & nearby villages',
-      'Quick response from local technicians',
-    ],
-    ctaPrimary: { text: 'Book RO Service', href: '/ro-service-soro' },
-    ctaSecondary: {
-      text: `Call ${BUSINESS_INFO.phone}`,
-      href: `tel:${BUSINESS_INFO.phone}`,
-    },
-  },
-];
 
 const AUTOPLAY_MS = 6000;
 
@@ -105,6 +49,51 @@ function SlideButton({
 }
 
 export default function Carousel() {
+  const t = useTranslations('carousel');
+  const slides = [
+    {
+      image: '/assets/images/products/web/kent-grand-star.jpg',
+      alt: t('slide1.alt'),
+      eyebrow: t('slide1.eyebrow'),
+      title: t('slide1.title'),
+      points: [t('slide1.point1'), t('slide1.point2'), t('slide1.point3')],
+      ctaPrimary: {
+        text: t('slide1.primaryCta'),
+        href: '/products/water-purifiers',
+      },
+      ctaSecondary: {
+        text: t('slide1.secondaryCta'),
+        href: whatsappUrl(t('slide1.whatsappMessage')),
+      },
+    },
+    {
+      image: '/assets/images/products/web/hindware-bldc-chimneys.jpg',
+      alt: t('slide2.alt'),
+      eyebrow: t('slide2.eyebrow'),
+      title: t('slide2.title'),
+      points: [t('slide2.point1'), t('slide2.point2'), t('slide2.point3')],
+      ctaPrimary: {
+        text: t('slide2.primaryCta'),
+        href: '/products/kitchen-chimneys',
+      },
+      ctaSecondary: {
+        text: t('slide2.secondaryCta'),
+        href: whatsappUrl(t('slide2.whatsappMessage')),
+      },
+    },
+    {
+      image: '/assets/images/products/web/kent-ro-water-purifiers.jpg',
+      alt: t('slide3.alt'),
+      eyebrow: t('slide3.eyebrow'),
+      title: t('slide3.title'),
+      points: [t('slide3.point1'), t('slide3.point2'), t('slide3.point3')],
+      ctaPrimary: { text: t('slide3.primaryCta'), href: '/ro-service-soro' },
+      ctaSecondary: {
+        text: t('slide3.secondaryCta', { phone: BUSINESS_INFO.phone }),
+        href: `tel:${BUSINESS_INFO.phone}`,
+      },
+    },
+  ];
   const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);
 
@@ -114,7 +103,7 @@ export default function Carousel() {
       setActive((i) => (i + 1) % slides.length);
     }, AUTOPLAY_MS);
     return () => clearInterval(timer);
-  }, [paused]);
+  }, [paused, slides.length]);
 
   return (
     <section
@@ -174,12 +163,12 @@ export default function Carousel() {
                     <Phone size={16} /> {BUSINESS_INFO.phone}
                   </a>
                   <a
-                    href={whatsappUrl('Hello, I need help')}
+                    href={whatsappUrl(t('helpMessage'))}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1 hover:text-green-600"
                   >
-                    <MessageCircle size={16} /> WhatsApp
+                    <MessageCircle size={16} /> {t('whatsapp')}
                   </a>
                 </div>
               </div>
@@ -206,7 +195,7 @@ export default function Carousel() {
           <button
             key={slide.title}
             type="button"
-            aria-label={`Show slide ${index + 1}`}
+            aria-label={t('showSlide', { number: index + 1 })}
             onClick={() => setActive(index)}
             className={`h-2.5 w-2.5 rounded-full transition ${
               index === active ? 'bg-blue-600' : 'bg-blue-300 hover:bg-blue-400'

@@ -4,6 +4,8 @@ import '@/styles/global.css';
 import { ReactNode } from 'react';
 import { cn } from '@/utils/helpers';
 import FloatingActions from '@/components/FloatingActions';
+import { NextIntlClientProvider } from 'next-intl';
+import { getLocale, getMessages } from 'next-intl/server';
 import Script from 'next/script';
 import { generateLocalBusinessSchema } from '@/utils/seo';
 
@@ -61,11 +63,13 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: ReactNode;
 }>) {
+  const locale = await getLocale();
+  const messages = await getMessages({ locale });
   const googleAdsId = process.env.NEXT_PUBLIC_GOOGLE_ADS_ID;
   const gtmId = process.env.NEXT_PUBLIC_GTM_ID || 'GTM-W245FH97';
 
@@ -115,7 +119,9 @@ export default function RootLayout({
           }}
         />
         {children}
-        <FloatingActions />
+        <NextIntlClientProvider locale={locale} messages={messages}>
+          <FloatingActions />
+        </NextIntlClientProvider>
       </body>
     </html>
   );
