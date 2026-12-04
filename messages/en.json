@@ -94,10 +94,29 @@
     "send": "Send Message"
   },
   "footer": {
-    "company": "Company",
+    "brandDesc": "Trusted RO sales, installation and service in Soro, Balasore and nearby villages.",
+    "callNow": "📞 Call Now",
+    "contactUs": "Contact Us",
+    "location": "Soro, Odisha, India",
+    "quickLinks": "Quick Links",
+    "home": "Home",
+    "aboutUs": "About Us",
+    "services": "Services",
+    "contact": "Contact",
     "legal": "Legal",
-    "followUs": "Follow Us",
-    "rights": "All rights reserved",
-    "designedBy": "Designed and developed with care"
+    "privacyPolicy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "ourLocation": "Our Location",
+    "mapTitle": "Saraswati Enterprises Location",
+    "rights": "All rights reserved.",
+    "logoAlt": "RO Service Logo"
+  },
+  "header": {
+    "call": "Call now",
+    "waLabel": "Chat on WhatsApp",
+    "waMsg": "Hello, I'm interested in your products/services",
+    "open": "Open menu",
+    "close": "Close menu",
+    "logoAlt": "Saraswati Enterprises Logo"
   }
 }

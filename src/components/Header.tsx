@@ -2,8 +2,8 @@
 
 import { Link, usePathname } from '@/i18n/navigation';
 import { useEffect, useState } from 'react';
-
 import { useTranslations } from 'next-intl';
+
 import { Menu, X, PhoneCallIcon, MessageCircle } from 'lucide-react';
 import Image from 'next/image';
 import { BUSINESS_INFO } from '@/data/constants';
@@ -11,6 +11,7 @@ import LanguageSwitcher from './LanguageSwitcher';
 
 export default function Header() {
   const t = useTranslations('navigation');
+  const h = useTranslations('header');
   const [menuOpen, setMenuOpen] = useState(false);
   const pathname = usePathname();
 
@@ -43,7 +44,7 @@ export default function Header() {
         <Link href="/" className="flex items-center gap-3">
           <Image
             src="/assets/images/logo.png"
-            alt="Saraswati Enterprises Logo"
+            alt={h('logoAlt')}
             width={100}
             height={60}
             priority
@@ -69,17 +70,17 @@ export default function Header() {
           <a
             href={`tel:${BUSINESS_INFO.phone}`}
             className="flex items-center gap-2 text-[#101010] font-medium hover:text-blue-600 transition"
-            title="Call now"
+            title={h('call')}
           >
             <PhoneCallIcon size={18} className="text-blue-500" />
             <span className="text-sm">{BUSINESS_INFO.phone}</span>
           </a>
           <a
-            href={`https://wa.me/${BUSINESS_INFO.whatsapp.replace(/\D/g, '')}?text=Hello, I'm interested in your products/services`}
+            href={`https://wa.me/${BUSINESS_INFO.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(h('waMsg'))}`}
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 bg-green-500 text-white px-3 py-2 rounded-lg font-medium text-sm hover:bg-green-600 transition"
-            title="Chat on WhatsApp"
+            title={h('waLabel')}
           >
             <MessageCircle size={16} />
             {t('whatsapp')}
@@ -97,7 +98,7 @@ export default function Header() {
           <a
             href={`tel:${BUSINESS_INFO.phone}`}
             className="flex items-center gap-1 text-blue-600 hover:text-blue-700 transition text-xs font-semibold px-2 py-1.5 rounded hover:bg-blue-50"
-            title="Call now"
+            title={h('call')}
           >
             <PhoneCallIcon size={14} />
             <span>{BUSINESS_INFO.phone}</span>
@@ -106,7 +107,7 @@ export default function Header() {
             type="button"
             onClick={() => setMenuOpen(!menuOpen)}
             className="text-[#101010] focus:outline-none"
-            aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+            aria-label={menuOpen ? h('close') : h('open')}
           >
             {menuOpen ? <X size={28} /> : <Menu size={28} />}
           </button>
@@ -137,7 +138,7 @@ export default function Header() {
               <PhoneCallIcon size={18} /> {t('call_now')}
             </a>
             <a
-              href={`https://wa.me/${BUSINESS_INFO.whatsapp.replace(/\D/g, '')}?text=Hello, I'm interested in your products/services`}
+              href={`https://wa.me/${BUSINESS_INFO.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(h('waMsg'))}`}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2 rounded-lg bg-green-500 px-3 py-2.5 text-sm font-semibold text-white"
