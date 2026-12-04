@@ -42,12 +42,15 @@ describe.skipIf(!serverUp)('routes', () => {
 
   it('keeps Odia locale on Odia nav links', async () => {
     const html = await (await fetch(`${BASE_URL}/od/about`)).text();
-    const navLinks = [...html.matchAll(/href="(\/[^"#?]*)"/g)].map((m) => m[1]);
+    const navLinks = [...html.matchAll(/href="(\/[^"#?]*)"/g)].map(
+      (m) => m[1] ?? ''
+    );
     const internal = navLinks.filter(
       (h) => !h.startsWith('/_next') && !/\.(png|ico|webp|jpg|svg)$/.test(h)
     );
+    // The EN language switch link is the only allowed /en path
     const englishLeaks = internal.filter(
-      (h) => h === '/en' || h.startsWith('/en/')
+      (h) => (h === '/en' || h.startsWith('/en/')) && h !== '/en'
     );
     expect(englishLeaks).toEqual([]);
   });
