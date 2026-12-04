@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation';
+import { getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import Image from 'next/image';
 import products from '@/data/products.json';
@@ -69,14 +70,17 @@ export default async function ProductPage({ params }: ProductPageProps) {
   }
 
   const relatedProducts = getRelatedProducts(product);
+  const t = await getTranslations('productDetail');
+  const c = await getTranslations('waterPurifierDetail');
+  const tl = await getTranslations('products.waterPurifiers');
   const whatsappMessage = encodeURIComponent(
-    `Hello, I'm interested in the ${product.model}. Please share the price, warranty, and installation details.`
+    c('whatsappMessage', { model: product.model })
   );
 
   const breadcrumbs: Array<{ name: string; url?: string }> = [
-    { name: 'Home', url: '/' },
-    { name: 'Products', url: '/products' },
-    { name: 'Water Purifiers', url: '/products/water-purifiers' },
+    { name: t('home'), url: '/' },
+    { name: t('products'), url: '/products' },
+    { name: tl('title'), url: '/products/water-purifiers' },
     { name: product.model },
   ];
 
@@ -136,7 +140,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
               ) : (
                 <div className="text-center">
                   <div className="w-48 h-48 mx-auto bg-gray-200 rounded-lg flex items-center justify-center mb-4">
-                    <span className="text-gray-500">No Image</span>
+                    <span className="text-gray-500">{t('noImage')}</span>
                   </div>
                 </div>
               )}
@@ -151,32 +155,32 @@ export default async function ProductPage({ params }: ProductPageProps) {
                 <h1 className="text-4xl font-bold text-gray-900 mb-2">
                   {product.model}
                 </h1>
-                <p className="text-gray-600 text-lg mb-4">
-                  Premium water purification for your home
-                </p>
+                <p className="text-gray-600 text-lg mb-4">{c('tagline')}</p>
               </div>
 
               {/* Specifications */}
               <div className="bg-white rounded-lg shadow-md p-6 mb-6">
                 <h2 className="text-xl font-bold text-gray-900 mb-4">
-                  Specifications
+                  {t('specifications')}
                 </h2>
                 <div className="space-y-3">
                   <div className="flex justify-between">
-                    <span className="text-gray-600">Category</span>
+                    <span className="text-gray-600">{t('categoryLabel')}</span>
                     <span className="font-medium text-gray-900">
                       {product.category.replace('-', ' ')}
                     </span>
                   </div>
                   <div className="flex justify-between">
-                    <span className="text-gray-600">Capacity</span>
+                    <span className="text-gray-600">{c('capacityLabel')}</span>
                     <span className="font-medium text-gray-900">
                       {product.capacity}
                     </span>
                   </div>
                   {product.suction && (
                     <div className="flex justify-between">
-                      <span className="text-gray-600">Flow Rate</span>
+                      <span className="text-gray-600">
+                        {c('flowRateLabel')}
+                      </span>
                       <span className="font-medium text-gray-900">
                         {product.suction}
                       </span>
@@ -184,7 +188,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
                   )}
                   {product.warranty && (
                     <div className="flex justify-between">
-                      <span className="text-gray-600">Warranty</span>
+                      <span className="text-gray-600">{t('warranty')}</span>
                       <span className="font-medium text-gray-900">
                         {product.warranty}
                       </span>
@@ -197,7 +201,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
               {product.features && product.features.length > 0 && (
                 <div className="bg-white rounded-lg shadow-md p-6 mb-6">
                   <h2 className="text-xl font-bold text-gray-900 mb-4">
-                    Key Features
+                    {t('keyFeatures')}
                   </h2>
                   <ul className="space-y-2">
                     {product.features.map((feature) => (
@@ -213,7 +217,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
               {/* Price Section */}
               <div className="bg-blue-50 rounded-lg p-6 mb-6 border border-blue-200">
                 <p className="text-gray-700 font-medium mb-4">
-                  For the latest price, availability, and installation details
+                  {c('priceNote')}
                 </p>
               </div>
 
@@ -231,35 +235,34 @@ export default async function ProductPage({ params }: ProductPageProps) {
             {/* Description */}
             <div className="bg-white rounded-lg shadow-md p-6">
               <h2 className="text-2xl font-bold text-gray-900 mb-4">
-                About This Product
+                {t('aboutProduct')}
               </h2>
               <p className="text-gray-700 leading-relaxed mb-4">
-                The {product.model} from {product.brand} is a high-quality water
-                purification system designed to meet the needs of modern
-                households. With a capacity of {product.capacity}, it delivers
-                clean, safe drinking water for your family.
+                {c('aboutParagraph1', {
+                  model: product.model,
+                  brand: product.brand,
+                  capacity: product.capacity ?? '',
+                })}
               </p>
               <p className="text-gray-700 leading-relaxed">
-                Our team at Saraswati Enterprises provides professional
-                installation, maintenance, and repair services for this product
-                in Soro, Balasore, and nearby villages.
+                {c('aboutParagraph2')}
               </p>
             </div>
 
             {/* Services */}
             <div className="bg-white rounded-lg shadow-md p-6">
               <h2 className="text-2xl font-bold text-gray-900 mb-4">
-                Our Services
+                {t('ourServices')}
               </h2>
               <ul className="space-y-3">
                 <li className="flex items-start gap-3">
                   <span className="text-blue-600 mt-1">●</span>
                   <div>
                     <p className="font-medium text-gray-900">
-                      Professional Installation
+                      {t('installationTitle')}
                     </p>
                     <p className="text-sm text-gray-600">
-                      Expert setup and testing
+                      {c('installationDescription')}
                     </p>
                   </div>
                 </li>
@@ -267,10 +270,10 @@ export default async function ProductPage({ params }: ProductPageProps) {
                   <span className="text-blue-600 mt-1">●</span>
                   <div>
                     <p className="font-medium text-gray-900">
-                      Regular Maintenance
+                      {c('maintenanceTitle')}
                     </p>
                     <p className="text-sm text-gray-600">
-                      Filter replacement & cleaning
+                      {c('maintenanceDescription')}
                     </p>
                   </div>
                 </li>
@@ -278,19 +281,21 @@ export default async function ProductPage({ params }: ProductPageProps) {
                   <span className="text-blue-600 mt-1">●</span>
                   <div>
                     <p className="font-medium text-gray-900">
-                      Repair & Troubleshooting
+                      {t('repairTitle')}
                     </p>
                     <p className="text-sm text-gray-600">
-                      Fast doorstep service
+                      {t('repairDescription')}
                     </p>
                   </div>
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="text-blue-600 mt-1">●</span>
                   <div>
-                    <p className="font-medium text-gray-900">Spare Parts</p>
+                    <p className="font-medium text-gray-900">
+                      {t('spareTitle')}
+                    </p>
                     <p className="text-sm text-gray-600">
-                      Genuine components available
+                      {t('spareDescription')}
                     </p>
                   </div>
                 </li>
@@ -302,7 +307,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
           {relatedProducts.length > 0 && (
             <div className="mb-12">
               <h2 className="text-3xl font-bold text-gray-900 mb-8">
-                Related {product.brand} Products
+                {c('relatedProducts', { brand: product.brand })}
               </h2>
               <div className="grid md:grid-cols-3 gap-6">
                 {relatedProducts.map((relatedProduct) => (
@@ -320,7 +325,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
                         />
                       ) : (
                         <div className="flex items-center justify-center h-full">
-                          <span className="text-gray-500">No Image</span>
+                          <span className="text-gray-500">{t('noImage')}</span>
                         </div>
                       )}
                     </div>
@@ -338,7 +343,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
                         href={`/products/water-purifiers/${relatedProduct.slug}`}
                         className="inline-block bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded font-medium transition text-sm"
                       >
-                        View Details
+                        {t('viewDetails')}
                       </Link>
                     </div>
                   </div>
@@ -350,62 +355,43 @@ export default async function ProductPage({ params }: ProductPageProps) {
           {/* FAQ Section */}
           <div className="bg-white rounded-lg shadow-md p-8 mb-12">
             <h2 className="text-3xl font-bold text-gray-900 mb-8">
-              Frequently Asked Questions
+              {t('faqHeading')}
             </h2>
             <div className="space-y-6">
               <div>
                 <h3 className="font-bold text-gray-900 mb-2">
-                  What is the warranty period?
+                  {c('faqWarrantyQuestion')}
                 </h3>
-                <p className="text-gray-700">
-                  Warranty details vary by product and purchase date. Contact us
-                  for verification of your specific unit&apos;s warranty
-                  coverage.
-                </p>
+                <p className="text-gray-700">{c('faqWarrantyAnswer')}</p>
               </div>
               <div>
                 <h3 className="font-bold text-gray-900 mb-2">
-                  Do you provide installation service?
+                  {c('faqInstallationQuestion')}
                 </h3>
-                <p className="text-gray-700">
-                  Yes! We provide professional installation at your doorstep in
-                  Soro, Balasore, and nearby villages. Enquire for details and
-                  scheduling.
-                </p>
+                <p className="text-gray-700">{c('faqInstallationAnswer')}</p>
               </div>
               <div>
                 <h3 className="font-bold text-gray-900 mb-2">
-                  How often should filters be replaced?
+                  {c('faqFilterQuestion')}
                 </h3>
-                <p className="text-gray-700">
-                  Filter replacement frequency depends on water quality and
-                  usage. Typically every 6-12 months. Our team will guide you on
-                  the best maintenance schedule.
-                </p>
+                <p className="text-gray-700">{c('faqFilterAnswer')}</p>
               </div>
               <div>
                 <h3 className="font-bold text-gray-900 mb-2">
-                  Is doorstep service available in my area?
+                  {t('faqAreaQuestion')}
                 </h3>
-                <p className="text-gray-700">
-                  We serve Soro town, nearby areas, villages, and surrounding
-                  regions in Balasore. Contact us with your location to confirm
-                  availability.
-                </p>
+                <p className="text-gray-700">{t('faqAreaAnswer')}</p>
               </div>
             </div>
           </div>
 
           {/* Contact CTA */}
           <div className="bg-gradient-to-r from-blue-600 to-blue-800 rounded-lg p-8 text-white text-center">
-            <h2 className="text-3xl font-bold mb-4">Ready to Get Started?</h2>
-            <p className="text-lg mb-6 opacity-90">
-              Contact Saraswati Enterprises for installation, pricing, and
-              service inquiries
-            </p>
+            <h2 className="text-3xl font-bold mb-4">{c('readyTitle')}</h2>
+            <p className="text-lg mb-6 opacity-90">{c('readyDescription')}</p>
             <ProductDetailsCTA
               whatsappUrl={`https://wa.me/${BUSINESS_INFO.whatsappRaw}?text=${encodeURIComponent(
-                `Hi, I'm interested in the ${product.model}. Please send me details.`
+                c('ctaMessage', { model: product.model })
               )}`}
               phoneUrl={`tel:${BUSINESS_INFO.phoneRaw}`}
               source="product-detail-cta"

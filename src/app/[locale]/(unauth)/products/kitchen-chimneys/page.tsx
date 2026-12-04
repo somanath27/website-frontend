@@ -5,6 +5,7 @@ import ProductListing from '@/components/ProductListing';
 import { Product } from '@/types/product';
 import { BUSINESS_INFO } from '@/data/constants';
 import { MessageCircle, Phone } from 'lucide-react';
+import { getTranslations } from 'next-intl/server';
 
 export const metadata: Metadata = {
   title:
@@ -13,22 +14,23 @@ export const metadata: Metadata = {
     'Hindware kitchen chimneys in Soro and Balasore. Professional installation, cleaning and repair across nearby villages.',
 };
 
-export default function ChimneysPage() {
+export default async function ChimneysPage() {
+  const t = await getTranslations('products.kitchenChimneys');
   const chimneys = getPhotoProducts(products as Product[]).filter(
     (p) => p.category === 'kitchen-chimneys'
   );
-  const whatsapp = `https://wa.me/${BUSINESS_INFO.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent("Hello, I'd like help choosing a kitchen chimney")}`;
+  const whatsapp = `https://wa.me/${BUSINESS_INFO.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(t('whatsappMessage'))}`;
 
   return (
     <>
       {/* Discount Banner - 100% Full Width - Outside Main */}
       <div className="fixed top-16 left-0 right-0 w-screen bg-gradient-to-r from-orange-600 to-orange-700 text-white py-3 text-center z-40">
         <p className="text-xs sm:text-sm md:text-base font-semibold leading-tight">
-          🎉 Special Offer: Up to{' '}
+          🎉 {t('discountPrefix')}{' '}
           <span className="text-base sm:text-lg md:text-xl font-bold">
-            40% OFF
+            {t('discountHighlight')}
           </span>{' '}
-          on selected kitchen chimneys!
+          {t('discountSuffix')}
         </p>
       </div>
 
@@ -37,14 +39,13 @@ export default function ChimneysPage() {
           <div className="pt-8 px-4">
             <div className="mx-auto max-w-7xl">
               <p className="text-sm font-semibold uppercase tracking-widest text-blue-600">
-                Kitchen Chimneys
+                {t('title')}
               </p>
               <h1 className="mt-3 max-w-3xl text-3xl font-extrabold md:text-5xl">
-                Hindware kitchen chimneys for a cleaner kitchen
+                {t('heading')}
               </h1>
               <p className="mt-4 max-w-2xl text-lg text-gray-600">
-                Chimneys that clear smoke, grease and odour, with installation,
-                cleaning and repair in Soro, Balasore and nearby villages.
+                {t('description')}
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a
@@ -53,13 +54,14 @@ export default function ChimneysPage() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 rounded-lg bg-green-500 px-5 py-3 font-semibold text-white hover:bg-green-600"
                 >
-                  <MessageCircle size={18} /> Enquire on WhatsApp
+                  <MessageCircle size={18} /> {t('enquireWhatsApp')}
                 </a>
                 <a
                   href={`tel:${BUSINESS_INFO.phone}`}
                   className="inline-flex items-center gap-2 rounded-lg bg-white px-5 py-3 font-semibold text-blue-700 hover:bg-blue-50"
                 >
-                  <Phone size={18} /> Call {BUSINESS_INFO.phone}
+                  <Phone size={18} />{' '}
+                  {t('callPhone', { phone: BUSINESS_INFO.phone })}
                 </a>
               </div>
             </div>

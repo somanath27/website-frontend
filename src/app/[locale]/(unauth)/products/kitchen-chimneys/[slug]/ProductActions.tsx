@@ -1,5 +1,6 @@
 'use client';
 
+import { useTranslations } from 'next-intl';
 import { trackEvent } from '@/utils/tracking';
 
 interface ProductActionsProps {
@@ -17,6 +18,7 @@ export function ProductCTAButtons({
   phoneUrl,
   colorTheme = 'blue',
 }: Omit<ProductActionsProps, 'whatsappMessage' | 'source'>) {
+  const t = useTranslations('productActions');
   const themeClass = colorTheme === 'amber' ? 'amber' : 'blue';
   return (
     <div className="space-y-3">
@@ -25,14 +27,14 @@ export function ProductCTAButtons({
         className="block w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-6 rounded-lg text-center transition"
         onClick={() => trackEvent('click_whatsapp', { product: productModel })}
       >
-        Enquire on WhatsApp
+        {t('enquireWhatsApp')}
       </a>
       <a
         href={phoneUrl}
         className={`block w-full bg-${themeClass}-600 hover:bg-${themeClass}-700 text-white font-bold py-3 px-6 rounded-lg text-center transition`}
         onClick={() => trackEvent('click_call', { product: productModel })}
       >
-        Call for Details
+        {t('callForDetails')}
       </a>
     </div>
   );
@@ -44,6 +46,7 @@ export function ProductDetailsCTA({
   source,
   colorTheme = 'amber',
 }: Omit<ProductActionsProps, 'productModel' | 'whatsappMessage'>) {
+  const t = useTranslations('productActions');
   const whiteTextClass =
     colorTheme === 'amber' ? 'text-amber-700' : 'text-blue-600';
   return (
@@ -57,7 +60,7 @@ export function ProductDetailsCTA({
           })
         }
       >
-        WhatsApp Us
+        {t('whatsappUs')}
       </a>
       <a
         href={phoneUrl}
@@ -66,7 +69,7 @@ export function ProductDetailsCTA({
           trackEvent('click_call', { source: source || 'product-detail-cta' })
         }
       >
-        Call Now
+        {t('callNow')}
       </a>
     </div>
   );

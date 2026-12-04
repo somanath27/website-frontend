@@ -75,13 +75,23 @@
       "title": "Water Purifiers",
       "heading": "Find the right water purifier for your home",
       "description": "KENT, Livpure and Kenstar purifiers, with installation, repair and maintenance across Soro, Balasore and nearby villages.",
-      "discount": "Special Offer: Up to 40% OFF on selected water purifiers!"
+      "discountPrefix": "Special Offer: Up to",
+      "discountHighlight": "40% OFF",
+      "discountSuffix": "on selected water purifiers!",
+      "enquireWhatsApp": "Enquire on WhatsApp",
+      "callPhone": "Call {phone}",
+      "whatsappMessage": "Hello, I'd like help choosing a water purifier"
     },
     "kitchenChimneys": {
       "title": "Kitchen Chimneys",
       "heading": "Hindware kitchen chimneys for a cleaner kitchen",
       "description": "Chimneys that clear smoke, grease and odour, with installation, cleaning and repair in Soro, Balasore and nearby villages.",
-      "discount": "Special Offer: Up to 40% OFF on selected kitchen chimneys!"
+      "discountPrefix": "Special Offer: Up to",
+      "discountHighlight": "40% OFF",
+      "discountSuffix": "on selected kitchen chimneys!",
+      "enquireWhatsApp": "Enquire on WhatsApp",
+      "callPhone": "Call {phone}",
+      "whatsappMessage": "Hello, I'd like help choosing a kitchen chimney"
     }
   },
   "contact": {
@@ -273,5 +283,84 @@
     "qrAlt": "QR Code",
     "addressLine1": "Infront of Cosmo Bazzar, Uttareswar",
     "addressLine2": "Soro, Balasore, Odisha, India"
+  },
+  "productsPage": {
+    "heading": "Our Products",
+    "description": "Choose a category to compare models, features and warranty details.",
+    "waterPurifiersTitle": "Water Purifiers",
+    "waterPurifiersBlurb": "KENT, Livpure and Kenstar RO, UV and UF purifiers for home drinking water.",
+    "kitchenChimneysTitle": "Kitchen Chimneys",
+    "kitchenChimneysBlurb": "Hindware BLDC and auto-clean chimneys for a smoke-free kitchen.",
+    "viewProducts": "View products"
+  },
+  "productActions": {
+    "enquireWhatsApp": "Enquire on WhatsApp",
+    "callForDetails": "Call for Details",
+    "whatsappUs": "WhatsApp Us",
+    "callNow": "Call Now"
+  },
+  "productDetail": {
+    "home": "Home",
+    "products": "Products",
+    "noImage": "No Image",
+    "categoryLabel": "Category",
+    "warranty": "Warranty",
+    "specifications": "Specifications",
+    "keyFeatures": "Key Features",
+    "aboutProduct": "About This Product",
+    "ourServices": "Our Services",
+    "faqHeading": "Frequently Asked Questions",
+    "faqAreaQuestion": "Is doorstep service available in my area?",
+    "faqAreaAnswer": "We serve Soro town, nearby areas, villages, and surrounding regions in Balasore. Contact us with your location to confirm availability.",
+    "viewDetails": "View Details",
+    "installationTitle": "Professional Installation",
+    "repairTitle": "Repair & Troubleshooting",
+    "repairDescription": "Fast doorstep service",
+    "spareTitle": "Spare Parts",
+    "spareDescription": "Genuine components available"
+  },
+  "waterPurifierDetail": {
+    "tagline": "Premium water purification for your home",
+    "capacityLabel": "Capacity",
+    "flowRateLabel": "Flow Rate",
+    "priceNote": "For the latest price, availability, and installation details",
+    "whatsappMessage": "Hello, I'm interested in the {model}. Please share the price, warranty, and installation details.",
+    "aboutParagraph1": "The {model} from {brand} is a high-quality water purification system designed to meet the needs of modern households. With a capacity of {capacity}, it delivers clean, safe drinking water for your family.",
+    "aboutParagraph2": "Our team at Saraswati Enterprises provides professional installation, maintenance, and repair services for this product in Soro, Balasore, and nearby villages.",
+    "installationDescription": "Expert setup and testing",
+    "maintenanceTitle": "Regular Maintenance",
+    "maintenanceDescription": "Filter replacement & cleaning",
+    "relatedProducts": "Related {brand} Products",
+    "faqWarrantyQuestion": "What is the warranty period?",
+    "faqWarrantyAnswer": "Warranty details vary by product and purchase date. Contact us for verification of your specific unit's warranty coverage.",
+    "faqInstallationQuestion": "Do you provide installation service?",
+    "faqInstallationAnswer": "Yes! We provide professional installation at your doorstep in Soro, Balasore, and nearby villages. Enquire for details and scheduling.",
+    "faqFilterQuestion": "How often should filters be replaced?",
+    "faqFilterAnswer": "Filter replacement frequency depends on water quality and usage. Typically every 6-12 months. Our team will guide you on the best maintenance schedule.",
+    "readyTitle": "Ready to Get Started?",
+    "readyDescription": "Contact Saraswati Enterprises for installation, pricing, and service inquiries",
+    "ctaMessage": "Hi, I'm interested in the {model}. Please send me details."
+  },
+  "kitchenChimneyDetail": {
+    "tagline": "Modern kitchen chimney for a clean, fresh cooking space",
+    "capacityLabel": "Size",
+    "flowRateLabel": "Suction Capacity",
+    "priceNote": "For the latest price, available sizes, and installation details",
+    "whatsappMessage": "Hello, I'm interested in the {model}. Please share pricing, installation details, and available sizes.",
+    "aboutParagraph1": "The {model} from {brand} is a modern kitchen chimney designed to effectively manage cooking fumes, grease, and odours. Available in {capacity} sizes, it combines stylish design with powerful performance.",
+    "aboutParagraph2": "Our team at Saraswati Enterprises provides professional installation, maintenance, and repair services for this chimney model in Soro, Balasore, and nearby villages. Easy cleaning and low maintenance make it ideal for modern kitchens.",
+    "installationDescription": "Expert mounting and duct work",
+    "maintenanceTitle": "Cleaning & Maintenance",
+    "maintenanceDescription": "Regular filter and motor care",
+    "relatedProducts": "Related {brand} Chimneys",
+    "faqSizeQuestion": "What size chimney do I need?",
+    "faqSizeAnswer": "Chimney size (600mm, 750mm, or 900mm) depends on your kitchen width. Our experts can help you choose the right size for your kitchen layout.",
+    "faqInstallationQuestion": "Do you provide installation?",
+    "faqInstallationAnswer": "Yes! Professional installation with proper duct work is part of our service. We handle everything from mounting to testing. Available in Soro, Balasore, and nearby villages.",
+    "faqCleanQuestion": "How often should I clean the chimney?",
+    "faqCleanAnswer": "For filterless models, cleaning is recommended monthly or as needed. Our maintenance service can be scheduled at your convenience.",
+    "readyTitle": "Ready to Upgrade Your Kitchen?",
+    "readyDescription": "Contact Saraswati Enterprises for chimney sales, installation, and service",
+    "ctaMessage": "Hi, I'm interested in the {model}. Please send me details and pricing."
   }
 }
