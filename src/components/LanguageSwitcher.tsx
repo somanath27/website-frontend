@@ -2,7 +2,8 @@
 
 import { useLocale } from 'next-intl';
 import { Globe } from 'lucide-react';
-import { Link, usePathname } from '@/i18n/navigation';
+import Link from 'next/link';
+import { getPathname, usePathname } from '@/i18n/navigation';
 
 export default function LanguageSwitcher() {
   const locale = useLocale();
@@ -19,10 +20,16 @@ export default function LanguageSwitcher() {
     <div className="flex items-center gap-2">
       <Globe size={16} className="text-gray-600" />
       <div className="flex gap-1">
-        <Link href={pathname} locale="en" className={linkClass('en')}>
+        <Link
+          href={getPathname({ href: pathname, locale: 'en' })}
+          className={linkClass('en')}
+        >
           EN
         </Link>
-        <Link href={pathname} locale="od" className={linkClass('od')}>
+        <Link
+          href={getPathname({ href: pathname, locale: 'od' })}
+          className={linkClass('od')}
+        >
           ଓଡ଼ିଆ
         </Link>
       </div>
