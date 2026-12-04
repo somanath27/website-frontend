@@ -3,23 +3,25 @@
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { usePathname } from 'next/navigation';
+import { useTranslations } from 'next-intl';
 import { Menu, X, PhoneCallIcon, MessageCircle } from 'lucide-react';
 import Image from 'next/image';
 import { BUSINESS_INFO } from '@/data/constants';
 import LanguageSwitcher from './LanguageSwitcher';
 
-const navLinks = [
-  { name: 'Home', href: '/' },
-  { name: 'Water Purifiers', href: '/products/water-purifiers' },
-  { name: 'Kitchen Chimneys', href: '/products/kitchen-chimneys' },
-  { name: 'RO Services', href: '/ro-service-soro' },
-  { name: 'About Us', href: '/about' },
-  { name: 'Contact Us', href: '/contact' },
-];
-
 export default function Header() {
+  const t = useTranslations('navigation');
   const [menuOpen, setMenuOpen] = useState(false);
   const pathname = usePathname();
+
+  const navLinks = [
+    { name: t('home'), href: '/' },
+    { name: t('water_purifiers'), href: '/products/water-purifiers' },
+    { name: t('kitchen_chimneys'), href: '/products/kitchen-chimneys' },
+    { name: t('ro_services'), href: '/ro-service-soro' },
+    { name: t('about'), href: '/about' },
+    { name: t('contact'), href: '/contact' },
+  ];
 
   useEffect(() => {
     setMenuOpen(false);
@@ -80,13 +82,13 @@ export default function Header() {
             title="Chat on WhatsApp"
           >
             <MessageCircle size={16} />
-            WhatsApp
+            {t('whatsapp')}
           </a>
           <Link
             href="/booking"
             className="rounded-lg bg-blue-600 px-5 py-2 text-sm font-bold text-white shadow-md hover:bg-blue-700 hover:shadow-lg transition"
           >
-            Book Now
+            {t('book_now')}
           </Link>
         </div>
 
@@ -132,7 +134,7 @@ export default function Header() {
               href={`tel:${BUSINESS_INFO.phone}`}
               className="flex items-center justify-center gap-2 rounded-lg border border-blue-600 px-3 py-2.5 text-sm font-semibold text-blue-700"
             >
-              <PhoneCallIcon size={18} /> Call Now
+              <PhoneCallIcon size={18} /> {t('call_now')}
             </a>
             <a
               href={`https://wa.me/${BUSINESS_INFO.whatsapp.replace(/\D/g, '')}?text=Hello, I'm interested in your products/services`}
@@ -140,7 +142,7 @@ export default function Header() {
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2 rounded-lg bg-green-500 px-3 py-2.5 text-sm font-semibold text-white"
             >
-              <MessageCircle size={18} /> WhatsApp
+              <MessageCircle size={18} /> {t('whatsapp')}
             </a>
           </div>
           <Link
@@ -148,7 +150,7 @@ export default function Header() {
             onClick={() => setMenuOpen(false)}
             className="mt-3 block w-full rounded-lg bg-blue-600 px-4 py-3 text-center text-base font-semibold text-white"
           >
-            Book a Service
+            {t('book_service')}
           </Link>
         </div>
       )}
